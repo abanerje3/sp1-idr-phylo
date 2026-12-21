@@ -1,0 +1,12 @@
+# External binaries the pipeline shells out to.
+#   conda env create -f environment.yml && conda activate sp1-idr-phylo
+name: sp1-idr-phylo
+channels: [conda-forge, bioconda]
+dependencies:
+  - python>=3.10
+  - mafft
+  - iqtree>=2.2
+  - trimal
+  - pip
+  - pip:
+      - -r requirements.txt
