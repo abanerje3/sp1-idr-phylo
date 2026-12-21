@@ -57,19 +57,41 @@ def gls_logL(V: np.ndarray, x: np.ndarray) -> float:
 
 def main() -> None:
     cfg = load_config(argparser(__doc__).parse_args().config)
-    recs = json.loads((DATA / "orthologs.json").read_text())
+    blob = json.loads((DATA / "orthologs.json").read_text())
+    recs, folded_start = blob["records"], blob["folded_span"][0]
+    ref_sp = blob["reference"]
     outgroup = cfg["outgroup"]
 
     tips, C, h = covariance(RESULTS / "scaffold_tree.nwk", outgroup)
     print(f"{len(tips)} tips; root-to-tip {h.min():.3f} to {h.max():.3f} "
           f"({h.max()/h.min():.1f}x -- tree is not ultrametric)")
 
+    # One IDR definition, transferred through the alignment: the folded core is
+    # located once on the reference, and each ortholog's boundary is whatever
+    # aligns to it. No per-sequence domain detection, so nothing here assumes a
+    # particular domain family.
+    aln = read_fasta(DATA / "full.aln.fa")
+    hu, col, n = aln[ref_sp], None, 0
+    for i, c in enumerate(hu):
+        if c != "-":
+            n += 1
+            if n == folded_start:
+                col = i
+                break
+    if col is None:
+        raise SystemExit(f"reference residue {folded_start} not found in the alignment")
     traits = {}
     for sp in tips:
-        r = recs[sp]
-        idr = r["seq"][: r["dbd_start"] - 1]
+        idr = aln[sp][:col].replace("-", "")
+        if len(idr) < 50:
+            raise SystemExit(f"{sp}: only {len(idr)} aa N-terminal to the folded core; "
+                             f"check its annotation or exclude it")
         traits[sp] = {k: fn(idr) for k, fn in TRAIT_FN.items()}
         traits[sp]["idr_len"] = len(idr)
+    print(f"IDR = residues before reference position {folded_start} "
+          f"(alignment column {col + 1}); lengths "
+          f"{min(t['idr_len'] for t in traits.values())}-"
+          f"{max(t['idr_len'] for t in traits.values())} aa")
 
     with open(RESULTS / "traits.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=["species"] + list(TRAIT_FN) + ["idr_len"])

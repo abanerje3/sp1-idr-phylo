@@ -29,6 +29,24 @@ traits by CV predicted the wrong answer: glycine ranked among the loosest traits
 by CV yet gives by far the strongest OU signal. Raw dispersion and constraint
 are different quantities; fit the models.
 
+**NCBI Taxonomy reproduces the hand-curated topology exactly.** The tree that
+`src/taxonomy.py` builds for these 24 species has Robinson-Foulds distance 0
+to the topology that was written by hand and validated against the gene tree.
+So the scaffold does not need curating per protein. NCBI leaves one node
+unresolved here (Eutheria, 3 children: Boreoeutheria, Afrotheria, Xenarthra);
+the code resolves polytomies arbitrarily and prints which ones, because
+IQ-TREE's -te needs a bifurcating tree. Set `species_tree` to impose a
+published topology where that matters.
+
+**The UniProt feature table reproduces the hand-written region partition.**
+Same 13 blocks, same boundaries bar one (UniProt's Repressor domain ends at 82;
+the hand version used the Disordered annotation's 93). Two rules were needed:
+a REGION spanning more than one folded unit is a binding annotation rather than
+a structural block, and must not relabel the linkers between domains (the
+VZV IE62-binding region, 619-785, otherwise renames all three inter-finger
+linkers); and generic notes such as "Disordered" add nothing to a partition of
+a protein that is mostly disordered.
+
 ## Caveats on current results
 
 - **The scaffold tree is not ultrametric** (root-to-tip 0.25 to 1.61, 6.5x).
@@ -77,7 +95,9 @@ motif (462-470, rate 0.405) as a conservation island inside otherwise fast TAD B
 
 ## Not yet done
 
-- TimeTree calibration, so rates can be stated per unit time
+- TimeTree calibration, so rates can be stated per unit time. `src/taxonomy.py`
+  already resolves every species against NCBI, so the taxids needed for a
+  TimeTree lookup are cached in `data/lineages.json`
 - Ancestral sequence reconstruction, to localise changes to branches rather than
   averaging rates over the tree
 - Whether 166-190 matches a known linear motif, and how far outside gnathostomes

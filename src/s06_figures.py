@@ -21,9 +21,26 @@ plt.rcParams.update({"font.size": 9, "axes.labelsize": 9, "axes.titlesize": 9,
 BLUE, PALE, GREY, RED = "#1F6FB2", "#9EC9E8", "#B8BCC2", "#B23A48"
 
 
+def short(name: str, n: int = 18) -> str:
+    """UniProt region names are long; keep axis and band labels readable."""
+    s = name.split(" (")[0].replace("Transactivation domain", "TAD")
+    s = s.replace("C2H2-type", "ZF").replace("linker ", "")
+    return s if len(s) <= n else s[: n - 1] + "\u2026"
+
+
 def rows(path):
     with open(path) as fh:
         return list(csv.DictReader(fh))
+
+
+def regions_of(cfg):
+    """The partition s04 resolved (config override or UniProt-derived)."""
+    p = DATA / "regions.json"
+    if p.exists():
+        return [tuple(r) for r in json.loads(p.read_text())]
+    if cfg.get("regions"):
+        return [tuple(r) for r in cfg["regions"]]
+    raise SystemExit("No region partition: run s04_site_rates.py first.")
 
 
 def profile(cfg, ax):
@@ -35,15 +52,15 @@ def profile(cfg, ax):
     sm = np.array([np.median([by[q] for q in range(p - 5, p + 6) if q in by]) for p in P])
     ytop, mean = 4.0, R.mean()
     lastx, row = -1e9, 0
-    for a, b, nme in cfg["regions"]:
-        if b - a < 40 and not nme.startswith("ZF"):
-            continue
-        row = (row + 1) % 2 if (a + b) / 2 - lastx < 70 else 0
+    for a, b, nme in regions_of(cfg):
+        if b - a < 40 and nme.startswith("linker"):
+            continue   # short linkers would crowd the band labels
+        row = (row + 1) % 2 if (a + b) / 2 - lastx < 90 else 0
         lastx = (a + b) / 2
-        col = BLUE if nme.startswith("ZF") and "linker" not in nme else (
-            PALE if nme.startswith("TAD A") else "#E8E8E8")
+        folded = not nme.startswith("linker")
+        col = BLUE if folded and b - a < 60 else ("#E8E8E8" if folded else "#F3F3F3")
         ax.add_patch(Rectangle((a, 0), b - a, ytop, color=col, alpha=0.45, lw=0, zorder=0))
-        ax.text((a + b) / 2, ytop * (0.90 - 0.055 * row), nme.split(" (")[0],
+        ax.text((a + b) / 2, ytop * (0.90 - 0.055 * row), short(nme),
                 ha="center", va="bottom", fontsize=7,
                 color=BLUE if col == BLUE else "#555555")
     inr = R <= ytop
@@ -73,12 +90,12 @@ def main() -> None:
 
     rr = sorted(rows(RESULTS / "region_rates.csv"), key=lambda r: -float(r["mean_rate"]))
     v = [float(r["mean_rate"]) for r in rr]
-    cols = [BLUE if r["region"].startswith("ZF") else (PALE if r["region"].startswith("TAD A") else GREY)
-            for r in rr]
+    cols = [GREY if r["region"].startswith("linker") else
+            (PALE if r["region"].startswith("Transactivation domain A") else BLUE) for r in rr]
     axB.barh(range(len(rr)), v, color=cols, height=0.66, zorder=3)
     axB.axvline(mean, color=RED, lw=0.8, ls="--", zorder=4)
     axB.set_yticks(range(len(rr)))
-    axB.set_yticklabels([r["region"].split(" (")[0] for r in rr], fontsize=7)
+    axB.set_yticklabels([short(r["region"]) for r in rr], fontsize=7)
     axB.set_xlabel("mean site rate"); axB.set_title("Rate by region")
 
     mc = rows(RESULTS / "model_comparison.csv")

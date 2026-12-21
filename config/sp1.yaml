@@ -1,19 +1,21 @@
-# Target protein. To run the pipeline on a different protein, copy this file
-# and change this block plus `species_tree`.
+# Target protein. To run the pipeline on another protein, copy this file and
+# change `reference` and `taxa`. Everything else has a sensible default:
+# the folded core and the region partition come from the reference's UniProt
+# entry, and the species topology from NCBI Taxonomy.
 name: sp1
 reference:
-  uniprot: P08047          # human SP1, 785 aa; supplies region annotations
+  uniprot: P08047          # human SP1, 785 aa; supplies features and regions
   ensembl_gene: ENSG00000185591
   species: homo_sapiens
 
-# Ensembl canonical transcripts are not always the orthologous isoform.
-# Each entry replaces that species' Ensembl sequence with a UniProt accession
-# chosen for N-terminal homology to the reference. See NOTES.md.
+# Ensembl's canonical transcript is not always the orthologous isoform. s01
+# warns when an ortholog's N-terminus disagrees with the reference; list the
+# corrections here. Start empty for a new protein. See NOTES.md.
 isoform_overrides:
   macaca_mulatta: H9ZCQ3   # Ensembl canonical is an alternative 5' exon (845 aa)
   bos_taurus:     A0JNC9   # same
 
-# One or two species per divergence level. Edit freely; species_tree must match.
+# One or two species per divergence level.
 taxa:
   - pan_troglodytes
   - pongo_abelii
@@ -41,49 +43,30 @@ taxa:
 
 # Dropped after QC. Reasons recorded so they are not silently re-added.
 exclude:
-  eptatretus_burgeri:      "fragmentary annotation (88 aa)"
+  eptatretus_burgeri:       "fragmentary annotation (88 aa)"
   ornithorhynchus_anatinus: "fragmentary annotation (316 aa)"
-  drosophila_melanogaster: "long-branch attraction (>1.4 subs/site)"
+  drosophila_melanogaster:  "long-branch attraction (>1.4 subs/site)"
 flag:
   lepisosteus_oculatus: "longest branch (1.02 subs/site); verify annotation"
 
 qc:
   min_length: 400
-  min_occupancy: 0.8       # alignment columns used for rates and summaries
+  min_occupancy: 0.8        # alignment columns used for rates and summaries
   trim_gap_threshold: 0.8
+  min_nterm_identity: 0.4   # below this, s01 flags a likely isoform mismatch
 
-# Accepted topology. Branch lengths are fitted onto it; it is NOT inferred
-# from the protein. See NOTES.md for why.
-species_tree: >
-  (callorhinchus_milii,((lepisosteus_oculatus,(danio_rerio,gadus_morhua)),
-  (latimeria_chalumnae,(xenopus_tropicalis,((anolis_carolinensis,
-  (chrysemys_picta_bellii,(crocodylus_porosus,gallus_gallus))),
-  ((notamacropus_eugenii,sarcophilus_harrisii),((loxodonta_africana,
-  dasypus_novemcinctus),((canis_lupus_familiaris,bos_taurus),((mus_musculus,
-  rattus_norvegicus),(microcebus_murinus,(callithrix_jacchus,(macaca_mulatta,
-  (pongo_abelii,(homo_sapiens,pan_troglodytes))))))))))))));
-
-outgroup: callorhinchus_milii   # used to root the tree for the covariance matrix
+outgroup: callorhinchus_milii   # roots the tree for the trait covariance matrix
 
 models:
   tree:  Q.MAMMAL+F+G4
   rates: Q.MAMMAL+F+R4
 
-# Non-overlapping partition of the reference, for per-region summaries.
-# Derived from the UniProt feature table; edit if you prefer other boundaries.
-regions:
-  - [1,   93,  "N-term / repressor"]
-  - [94,  145, "linker 94-145"]
-  - [146, 251, "TAD A (Gln-rich)"]
-  - [252, 260, "linker 252-260"]
-  - [261, 495, "TAD B (Gln-rich)"]
-  - [496, 610, "TAD C (charged)"]
-  - [611, 625, "pre-ZF linker"]
-  - [626, 650, "ZF1"]
-  - [651, 655, "ZF1-2 linker"]
-  - [656, 680, "ZF2"]
-  - [681, 685, "ZF2-3 linker"]
-  - [686, 708, "ZF3"]
-  - [709, 785, "Domain D"]
-
 traits: [pct_Q, pct_ST, pct_G, pct_P, pct_arom, fcr, ncpr]
+
+# --- optional overrides -------------------------------------------------
+# folded_span: [626, 708]   # where the structured core sits in the reference;
+#                           # default: from UniProt ZN_FING / DOMAIN / DNA_BIND
+# regions:                  # non-overlapping [start, end, name] blocks;
+#   - [1, 82, "Repressor"]  # default: derived from the UniProt feature table
+# species_tree: >           # a published topology, if you do not want NCBI's;
+#   (callorhinchus_milii,(...));

@@ -8,28 +8,9 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import csv, json, re
 import numpy as np
 from common import load_config, run, need, get, read_fasta, write_fasta, DATA, RESULTS, argparser
+import uniprot
 
 UNI = "https://rest.uniprot.org/uniprotkb"
-
-
-def uniprot_features(acc: str) -> list[dict]:
-    """Positional features from the UniProtKB flat file."""
-    txt = get(f"{UNI}/{acc}.txt", "uniprot", accept="text/plain")
-    (DATA / f"{acc}.txt").write_text(txt)
-    feats, cur = [], None
-    for ln in txt.splitlines():
-        if ln.startswith("FT   ") and ln[5] != " ":
-            parts = ln[5:].split()
-            m = re.match(r"(\d+)\.\.(\d+)$|^(\d+)$", parts[1] if len(parts) > 1 else "")
-            if m:
-                a = int(m.group(1) or m.group(3)); b = int(m.group(2) or m.group(3))
-                cur = {"key": parts[0], "start": a, "end": b, "note": ""}
-                feats.append(cur)
-            else:
-                cur = None
-        elif ln.startswith("FT  ") and cur is not None and "/note=" in ln:
-            cur["note"] = ln.split("/note=", 1)[1].strip().strip('"')
-    return feats
 
 
 def main() -> None:
@@ -57,10 +38,18 @@ def main() -> None:
             except ValueError:
                 pass
 
-    regions = [(a, b, n) for a, b, n in cfg["regions"]]
+    txt = uniprot.entry_text(acc, DATA, get)
+    feats = uniprot.features(txt)
+    if cfg.get("regions"):
+        regions = [(a, b, n) for a, b, n in cfg["regions"]]
+        print(f"regions: {len(regions)} blocks from config")
+    else:
+        regions = [(a, b, n) for a, b, n in
+                   uniprot.region_partition(feats, uniprot.sequence_length(txt))]
+        print(f"regions: {len(regions)} blocks derived from UniProt {acc}")
     region_of = lambda p: next((n for a, b, n in regions if a <= p <= b), "?")
-
-    feats = uniprot_features(acc)
+    # resolved partition, so later stages do not re-derive it
+    (DATA / "regions.json").write_text(json.dumps([list(r) for r in regions], indent=1))
     ann: dict[int, list[str]] = {}
     for f in feats:
         if f["key"] in ("MOD_RES", "MOTIF", "SITE", "CROSSLNK", "ZN_FING"):
