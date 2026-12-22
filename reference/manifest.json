@@ -1,0 +1,88 @@
+{
+  "generated_utc": "2026-12-22T06:09:21+00:00",
+  "iqtree_version": "3.1.4",
+  "note": "Frozen outputs for `make verify`. Regenerate only with scripts/make_reference.py after a change you have inspected.",
+  "files": {
+    "traits.csv": {
+      "key": [
+        "species"
+      ],
+      "tol": 1e-06,
+      "sha256": "e57b879cc6d80ecb430efad9cd8703c1af1b5878e4ece5f5bd7ebe59b2a27c1c",
+      "rows": 24,
+      "columns": 9
+    },
+    "site_rates.csv": {
+      "key": [
+        "ref_pos"
+      ],
+      "tol": 0.001,
+      "sha256": "ef7e7232bda3bf9e5561b65769d5dfea410406ace847db8b12f7bc32e55da0ab",
+      "rows": 785,
+      "columns": 8
+    },
+    "region_rates.csv": {
+      "key": [
+        "region"
+      ],
+      "tol": 0.001,
+      "sha256": "624c6cd17da04a39c5281d055a56a5cc439be1bf2048bee58d300dd08bd6ea2f",
+      "rows": 13,
+      "columns": 8
+    },
+    "model_comparison.csv": {
+      "key": [
+        "trait"
+      ],
+      "tol": 0.01,
+      "sha256": "5296f555b797b87b4b10e398a5543e3a82cdf8b6edded4619eff5084520d8463",
+      "rows": 7,
+      "columns": 8
+    },
+    "plddt_sites.csv": {
+      "key": [
+        "ref_pos"
+      ],
+      "tol": 0.001,
+      "sha256": "7b9e0e9e5b41a133eda8fdbc7cd05b1c26dffb92cc58611824cd2627d2055f0b",
+      "rows": 785,
+      "columns": 8
+    },
+    "plddt_region_traits.csv": {
+      "key": [
+        "species"
+      ],
+      "tol": 0.001,
+      "sha256": "7e23cd0babe043dfad04a8d5f68f07c78daeb18ecaa00b892d4def9d240ad9c2",
+      "rows": 22,
+      "columns": 14
+    },
+    "zf_contact_sites.csv": {
+      "key": [
+        "ref_pos"
+      ],
+      "tol": 0.001,
+      "sha256": "eca45c97d318c1c7200c992996046e9bd0e93bb41a905cb8b4b879d10af7ed79",
+      "rows": 73,
+      "columns": 8
+    },
+    "peint_site_scores.csv": {
+      "key": [
+        "ref_pos"
+      ],
+      "tol": 0.005,
+      "sha256": "062e96b55a3e09a55d9768e4725fd4118e541cad6f719005d9eddb7d824ce02b",
+      "rows": 785,
+      "columns": 7
+    },
+    "peint_region_constraint.csv": {
+      "key": [
+        "region"
+      ],
+      "tol": 0.005,
+      "sha256": "aa0bb5a88a93fea6c9a7334f6afd3da6cde7ae78378c6ba0ae2315972fca90cb",
+      "rows": 13,
+      "columns": 10
+    }
+  }
+}

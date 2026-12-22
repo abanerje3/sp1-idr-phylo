@@ -9,12 +9,17 @@ import csv, json, re
 import numpy as np
 from common import load_config, run, need, get, read_fasta, write_fasta, DATA, RESULTS, argparser
 import uniprot
+from fetchers import make_fetcher
 
 UNI = "https://rest.uniprot.org/uniprotkb"
 
 
 def main() -> None:
-    cfg = load_config(argparser(__doc__).parse_args().config)
+    ap = argparser(__doc__)
+    ap.add_argument("--fetcher", default="http", choices=("http", "skill", "auto"),
+                    help="only used if data/<accession>.txt is missing; s01 caches it")
+    a = ap.parse_args()
+    cfg = load_config(a.config)
     need("iqtree")
     ref_sp, acc = cfg["reference"]["species"], cfg["reference"]["uniprot"]
     min_occ = cfg["qc"]["min_occupancy"]
@@ -25,7 +30,8 @@ def main() -> None:
 
     run(["iqtree", "-s", str(DATA / "rates_input.fa"), "-te", str(DATA / "species.tre"),
          "-m", cfg["models"]["rates"], "--rate", "--prefix", str(DATA / "rates"),
-         "--quiet", "-redo", "-T", "2"])
+         "--quiet", "-redo", "-T", "2",
+         "-seed", str(cfg.get("iqtree_seed", 12345))])
 
     rate = {}
     for ln in (DATA / "rates.rate").read_text().splitlines():
@@ -38,7 +44,11 @@ def main() -> None:
             except ValueError:
                 pass
 
-    txt = uniprot.entry_text(acc, DATA, get)
+    # s01 caches this; the fetcher is only needed if data/ was cleared
+    txt = uniprot.entry_text(acc, DATA,
+                             make_fetcher(a.fetcher, get, cfg.get("ensembl_host")).uniprot_txt
+                             if not (DATA / f"{acc}.txt").exists()
+                             else (lambda _a: ""))
     feats = uniprot.features(txt)
     if cfg.get("regions"):
         regions = [(a, b, n) for a, b, n in cfg["regions"]]

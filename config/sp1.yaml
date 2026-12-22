@@ -53,7 +53,11 @@ qc:
   min_length: 400
   min_occupancy: 0.8        # alignment columns used for rates and summaries
   trim_gap_threshold: 0.8
-  min_nterm_identity: 0.4   # below this, s01 flags a likely isoform mismatch
+  # s01's N-terminal check. It flags a start that is displaced but still
+  # matches well, or a sequence meaningfully longer than the reference -- not
+  # low identity, which at 450 My is ordinary divergence. See nterm_verdict().
+  min_nterm_identity: 0.5   # identity needed before a displaced start counts
+  max_length_gain: 15       # aa longer than the reference before flagging
 
 outgroup: callorhinchus_milii   # roots the tree for the trait covariance matrix
 
@@ -63,6 +67,20 @@ models:
 
 traits: [pct_Q, pct_ST, pct_G, pct_P, pct_arom, fcr, ncpr]
 
+# s07: constraint beyond a generic model of protein evolution.
+peint:
+  # From the PEINT release (Zenodo 10.5281/zenodo.23315010). Not in the repo.
+  checkpoint: model_checkpoints/peint.ckpt
+  # PEINT's t is normalised to 1 expected substitution per site, the same unit as
+  # the fitted branch lengths, so patristic distance is passed through unchanged.
+  # Pairs outside this window are dropped: below t_min the descendant is nearly
+  # identical to the ancestor and the model has nothing to be surprised by (the
+  # 53 pairs under 0.05 are mostly primates), above t_max it is past anything in
+  # training. This set's median pair distance is 0.356; PEINT's training median
+  # was 0.38, so most pairs sit in its trained regime.
+  t_min: 0.05
+  t_max: 2.5
+
 # --- optional overrides -------------------------------------------------
 # folded_span: [626, 708]   # where the structured core sits in the reference;
 #                           # default: from UniProt ZN_FING / DOMAIN / DNA_BIND
@@ -70,3 +88,27 @@ traits: [pct_Q, pct_ST, pct_G, pct_P, pct_arom, fcr, ncpr]
 #   - [1, 82, "Repressor"]  # default: derived from the UniProt feature table
 # species_tree: >           # a published topology, if you do not want NCBI's;
 #   (callorhinchus_milii,(...));
+
+# --- reproducibility --------------------------------------------------------
+# IQ-TREE picks a random seed per run if not given one. Branch-length fitting on
+# a fixed topology is near-deterministic, but +R4 free-rate optimisation can
+# settle in different optima, so the seed is pinned.
+iqtree_seed: 12345
+
+# rest.ensembl.org is the ROLLING endpoint: ortholog sets change with each
+# quarterly release. Pinning by URL is unreliable -- Ensembl keeps only about
+# five releases of the REST archive and those have gone offline before -- so the
+# real pin is that data/orthologs.json is committed to the repo. s01 only needs
+# to run when you re-point at a new protein or deliberately refresh.
+#
+# If an archive for your release is up, set it here and s01 will use it:
+#   ensembl_host: https://e113.rest.ensembl.org
+# Leave unset to use the current release, and record what you got:
+#   make provenance   ->  results/provenance.json
+
+# s09: DNA-contact residues, calibrated on a homologous C2H2-DNA co-crystal.
+# Sp1 has no structure bound to DNA; 1AAY is Zif268 at 1.6 A.
+zf_contacts:
+  reference_pdb: 1AAY
+  cutoff_angstrom: 4.0
+  region_pattern: C2H2

@@ -1,7 +1,8 @@
-numpy>=1.24
-scipy>=1.10
-pandas>=2.0
-matplotlib>=3.7
-dendropy>=5.0
-pyyaml>=6.0
-requests>=2.31
+# Core pipeline (stages s01-s06, s08, s09). Pinned: these versions produced the
+# numbers in NOTES.md and reference/. Stage s07 needs requirements-peint.txt.
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.2
+matplotlib==3.9.2
+dendropy==5.0.1
+pyyaml==6.0.2

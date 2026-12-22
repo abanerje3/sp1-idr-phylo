@@ -1,0 +1,786 @@
+ref_pos,aa,region,mean_excess,sd_excess,n_pairs,site_rate
+1,M,Repressor domain,0.51117,0.93404,248,0.4729
+2,S,Repressor domain,-0.0368,1.29837,246,4.1352
+3,D,Repressor domain,-0.67357,1.25255,337,7.5403
+4,Q,Repressor domain,-0.30904,0.93978,382,2.8884
+5,D,Repressor domain,-0.20793,0.80513,382,1.3608
+6,H,Repressor domain,-0.51434,1.37718,382,1.6132
+7,S,Repressor domain,0.10226,0.78674,382,1.4091
+8,M,Repressor domain,-1.21329,1.5548,395,2.4958
+9,D,Repressor domain,-0.07465,0.74303,352,1.9168
+10,E,Repressor domain,-0.34596,0.96979,395,0.933
+11,M,Repressor domain,-0.05369,1.08003,395,1.6255
+12,T,Repressor domain,-0.88485,1.78013,418,0.503
+13,A,Repressor domain,-0.2282,1.03496,418,0.9455
+14,V,Repressor domain,0.16652,0.91336,405,1.6501
+15,V,Repressor domain,-0.67118,1.90716,418,1.7458
+16,K,Repressor domain,-0.50457,1.527,418,0.9035
+17,I,Repressor domain,-0.87599,1.31585,395,2.2703
+18,E,Repressor domain,0.17409,0.90867,353,1.0681
+19,K,Repressor domain,0.24471,0.71314,330,1.6794
+20,G,Repressor domain,-0.6603,1.46886,330,6.9847
+21,V,Repressor domain,-0.2797,1.00379,396,2.4199
+22,G,Repressor domain,0.25912,0.57084,396,0.9014
+23,G,Repressor domain,0.08926,1.02726,396,1.3135
+24,N,Repressor domain,0.11249,0.54177,171,1.5698
+25,N,Repressor domain,-0.30067,0.92521,171,0.8131
+26,G,Repressor domain,0.36733,0.22739,171,0.8699
+27,G,Repressor domain,0.51754,0.20757,171,0.8699
+28,N,Repressor domain,-0.14259,1.22606,171,5.6488
+29,G,Repressor domain,0.72071,0.29803,171,0.8699
+30,N,Repressor domain,-0.10049,0.70089,215,0.7517
+31,G,Repressor domain,0.62486,0.6425,201,0.8308
+32,G,Repressor domain,0.72148,0.58251,215,1.5914
+33,G,Repressor domain,0.80634,0.42291,235,0.9459
+34,A,Repressor domain,-0.24899,1.06873,326,1.2652
+35,F,Repressor domain,-2.30818,1.27464,326,0.5647
+36,S,Repressor domain,0.23337,0.64634,326,2.1092
+37,Q,Repressor domain,0.01142,0.47101,326,0.3504
+38,A,Repressor domain,-0.23246,0.63314,303,1.9725
+39,R,Repressor domain,-0.33875,0.83317,280,1.7109
+40,S,Repressor domain,0.71785,0.23431,257,0.5595
+41,S,Repressor domain,0.48738,0.62088,281,1.8977
+42,S,Repressor domain,0.29798,1.04879,281,2.0187
+43,T,Repressor domain,0.24533,0.61019,304,2.076
+44,G,Repressor domain,0.05083,0.65595,284,2.8529
+45,S,Repressor domain,0.56075,0.35049,307,0.4618
+46,S,Repressor domain,0.77361,0.48936,307,1.0435
+47,S,Repressor domain,0.88561,0.36764,307,0.9218
+48,S,Repressor domain,0.47416,0.93714,307,2.1874
+49,T,Repressor domain,0.23051,1.37522,223,2.7615
+50,G,Repressor domain,0.43224,0.54656,403,1.6501
+51,G,Repressor domain,0.36543,1.02359,417,1.5682
+52,G,Repressor domain,0.20334,1.02921,440,2.4632
+53,G,Repressor domain,0.4158,0.92087,440,2.0503
+54,Q,Repressor domain,-0.6509,1.29995,440,2.0387
+55,E,Repressor domain,-0.12882,0.93812,440,1.7385
+56,S,Repressor domain,0.6133,0.46742,440,0.9914
+57,Q,Repressor domain,0.37359,0.64461,440,0.6345
+58,P,Repressor domain,0.18588,0.90639,440,0.7687
+59,S,Repressor domain,0.76413,0.38336,440,0.1953
+60,P,Repressor domain,0.29972,0.67716,440,0.6828
+61,L,Repressor domain,0.40966,0.44504,440,0.4672
+62,A,Repressor domain,0.37226,0.81365,440,0.2496
+63,L,Repressor domain,0.54773,0.46355,440,0.269
+64,L,Repressor domain,0.12652,0.25064,440,0.269
+65,A,Repressor domain,0.26002,0.22317,440,0.2277
+66,A,Repressor domain,0.38863,0.22662,440,0.2286
+67,T,Repressor domain,0.49434,0.31883,440,0.1887
+68,C,Repressor domain,0.13758,0.71648,440,0.2391
+69,S,Repressor domain,0.73571,0.26882,440,0.1953
+70,R,Repressor domain,0.47395,0.2842,440,0.198
+71,I,Repressor domain,0.32903,1.01264,440,0.3676
+72,E,Repressor domain,0.29426,0.69985,440,0.4473
+73,S,Repressor domain,0.1677,1.22735,440,0.9297
+74,P,Repressor domain,0.58127,0.40482,440,0.4487
+75,N,Repressor domain,0.00454,1.14032,417,0.9267
+76,E,Repressor domain,0.46391,0.651,440,0.4107
+77,N,Repressor domain,0.55119,0.48178,440,0.6567
+78,S,Repressor domain,-0.06207,0.8737,440,1.5207
+79,N,Repressor domain,0.14141,0.80708,440,1.6561
+80,N,Repressor domain,-0.22031,0.83585,350,1.7103
+81,S,Repressor domain,0.57427,0.6119,372,0.7034
+82,Q,Repressor domain,0.33253,0.64048,372,0.9734
+83,G,linker 83-145,-0.04652,0.97162,280,0.7018
+84,P,linker 83-145,-0.44459,1.26342,326,1.7216
+85,S,linker 83-145,-0.00322,1.01467,418,2.3386
+86,Q,linker 83-145,0.13221,0.81812,440,1.1708
+87,S,linker 83-145,-0.17804,0.93283,440,1.2261
+88,G,linker 83-145,0.06979,0.6534,440,1.4162
+89,G,linker 83-145,0.25048,0.58651,440,1.8938
+90,T,linker 83-145,-0.33228,1.0547,440,1.7097
+91,G,linker 83-145,0.3981,0.5426,440,2.1726
+92,E,linker 83-145,-0.14179,1.00478,440,0.5124
+93,L,linker 83-145,0.30863,0.93559,440,0.269
+94,D,linker 83-145,0.32995,0.70805,418,0.2456
+95,L,linker 83-145,0.55104,0.42466,418,0.292
+96,T,linker 83-145,-0.55094,1.36179,418,1.2045
+97,A,linker 83-145,-1.16768,1.57643,395,1.7855
+98,T,linker 83-145,-1.51598,2.03418,418,1.5995
+99,Q,linker 83-145,-0.95702,2.30166,440,1.0702
+100,L,linker 83-145,-0.28134,1.16627,440,1.6704
+101,S,linker 83-145,-0.58033,1.06113,417,1.4188
+102,Q,linker 83-145,0.65525,0.68124,417,0.4854
+103,G,linker 83-145,-0.61382,1.1124,440,2.2739
+104,A,linker 83-145,0.43178,0.52177,440,0.8133
+105,N,linker 83-145,0.5548,0.52987,440,0.1986
+106,G,linker 83-145,-0.05043,1.71285,440,0.6747
+107,W,linker 83-145,-2.98792,1.46236,440,0.3569
+108,Q,linker 83-145,0.58586,0.57129,440,0.509
+109,I,linker 83-145,0.27162,0.81945,440,0.6687
+110,I,linker 83-145,0.14928,0.98057,440,0.4749
+111,S,linker 83-145,-0.43437,1.44423,396,0.4557
+112,S,linker 83-145,-0.64627,1.04317,440,1.0285
+113,S,linker 83-145,-0.46989,1.35612,440,1.9731
+114,S,linker 83-145,-0.07719,1.22394,440,1.5002
+115,G,linker 83-145,-0.19933,1.00605,440,1.8142
+116,A,linker 83-145,0.1879,0.41392,440,0.8096
+117,T,linker 83-145,0.23187,0.69394,417,1.5111
+118,P,linker 83-145,-0.17361,0.85858,417,1.9352
+119,T,linker 83-145,0.30904,0.56141,417,1.6066
+120,S,linker 83-145,0.21159,0.69209,440,1.1558
+121,K,linker 83-145,-0.63679,1.38182,440,1.489
+122,E,linker 83-145,-0.06565,0.86876,440,2.1452
+123,Q,linker 83-145,0.51821,0.57874,440,1.7979
+124,S,linker 83-145,-0.36826,0.9269,440,1.9803
+125,G,linker 83-145,0.23214,0.75525,440,1.9733
+126,S,linker 83-145,-0.11436,0.90109,417,2.0069
+127,S,linker 83-145,0.17533,0.95353,417,2.9409
+128,T,linker 83-145,-0.19345,1.15525,397,1.9742
+129,N,linker 83-145,-0.41714,1.28466,290,1.9594
+130,G,linker 83-145,0.42046,0.62163,290,1.7831
+131,S,linker 83-145,0.36925,0.73908,267,1.7083
+132,N,linker 83-145,-0.33078,1.24524,237,2.2649
+133,G,linker 83-145,0.41815,0.774,283,1.4226
+134,S,linker 83-145,-0.23154,1.26782,375,1.9928
+135,E,linker 83-145,-0.5808,1.56328,420,1.9189
+136,S,linker 83-145,0.41489,0.94507,420,1.5287
+137,S,linker 83-145,0.10009,1.25908,420,1.7015
+138,K,linker 83-145,-0.73863,1.42991,420,0.5344
+139,N,linker 83-145,0.13833,0.67738,420,0.837
+140,R,linker 83-145,-0.02177,1.09187,420,0.3671
+141,T,linker 83-145,-1.23553,1.81936,420,1.7463
+142,V,linker 83-145,0.42821,0.68222,420,0.9673
+143,S,linker 83-145,0.13808,0.87573,420,1.5718
+144,G,linker 83-145,-1.06699,1.44869,440,2.08
+145,G,linker 83-145,0.62259,0.44127,440,0.9994
+146,Q,Transactivation domain A (Gln-rich),-0.01146,1.14778,440,1.1254
+147,Y,Transactivation domain A (Gln-rich),-0.30514,1.29914,440,1.368
+148,V,Transactivation domain A (Gln-rich),0.29896,0.63099,440,0.6341
+149,V,Transactivation domain A (Gln-rich),0.35545,0.60473,440,0.3652
+150,A,Transactivation domain A (Gln-rich),-0.94118,1.62497,352,1.6668
+151,A,Transactivation domain A (Gln-rich),-0.52404,1.19368,440,1.7721
+152,A,Transactivation domain A (Gln-rich),-0.44326,1.27857,418,1.8309
+153,P,Transactivation domain A (Gln-rich),-0.49749,1.34783,418,1.1064
+154,N,Transactivation domain A (Gln-rich),0.0153,0.84371,418,0.6397
+155,L,Transactivation domain A (Gln-rich),-0.36158,1.3143,418,1.5799
+156,Q,Transactivation domain A (Gln-rich),0.62702,0.47216,440,0.3021
+157,N,Transactivation domain A (Gln-rich),0.34826,0.74712,440,0.6512
+158,Q,Transactivation domain A (Gln-rich),0.25214,0.90008,440,0.5343
+159,Q,Transactivation domain A (Gln-rich),0.58261,0.37516,440,0.3021
+160,V,Transactivation domain A (Gln-rich),0.60756,0.30689,440,0.2492
+161,L,Transactivation domain A (Gln-rich),0.2355,0.94277,440,0.4582
+162,T,Transactivation domain A (Gln-rich),-0.06459,1.07545,440,0.6402
+163,G,Transactivation domain A (Gln-rich),-1.08871,1.48216,440,1.1661
+164,L,Transactivation domain A (Gln-rich),0.69711,0.39945,440,0.269
+165,P,Transactivation domain A (Gln-rich),-0.71992,1.24593,440,1.6457
+166,G,Transactivation domain A (Gln-rich),0.35932,0.59751,417,0.4177
+167,V,Transactivation domain A (Gln-rich),-0.23935,1.4828,440,0.7803
+168,M,Transactivation domain A (Gln-rich),-0.67988,1.8907,440,0.2043
+169,P,Transactivation domain A (Gln-rich),0.12929,0.88813,440,0.3102
+170,N,Transactivation domain A (Gln-rich),0.48146,0.30166,440,0.1986
+171,I,Transactivation domain A (Gln-rich),0.54658,0.2226,440,0.1932
+172,Q,Transactivation domain A (Gln-rich),0.42993,0.28349,440,0.3021
+173,Y,Transactivation domain A (Gln-rich),0.21036,0.12744,440,0.2925
+174,Q,Transactivation domain A (Gln-rich),0.3007,0.20621,440,0.3021
+175,V,Transactivation domain A (Gln-rich),0.48818,0.18933,440,0.1906
+176,I,Transactivation domain A (Gln-rich),0.4322,0.17686,440,0.1932
+177,P,Transactivation domain A (Gln-rich),0.1537,0.08255,440,0.2123
+178,Q,Transactivation domain A (Gln-rich),0.39313,0.25495,440,0.3021
+179,F,Transactivation domain A (Gln-rich),0.40023,0.18786,440,0.2792
+180,Q,Transactivation domain A (Gln-rich),0.3449,0.21813,440,0.3021
+181,T,Transactivation domain A (Gln-rich),0.6446,0.22261,440,0.1887
+182,V,Transactivation domain A (Gln-rich),0.12136,1.02058,440,0.3543
+183,D,Transactivation domain A (Gln-rich),0.42466,0.15285,440,0.2287
+184,G,Transactivation domain A (Gln-rich),0.0702,0.03712,440,0.244
+185,Q,Transactivation domain A (Gln-rich),0.2713,0.15554,440,0.3021
+186,Q,Transactivation domain A (Gln-rich),0.39053,0.19281,440,0.3021
+187,L,Transactivation domain A (Gln-rich),0.48699,0.15693,440,0.269
+188,Q,Transactivation domain A (Gln-rich),0.28299,0.14869,440,0.3021
+189,F,Transactivation domain A (Gln-rich),-0.17982,1.31247,440,0.4733
+190,A,Transactivation domain A (Gln-rich),-0.25717,1.40478,440,0.4175
+191,A,Transactivation domain A (Gln-rich),-1.80741,1.85949,440,0.6734
+192,T,Transactivation domain A (Gln-rich),-0.00356,1.00641,395,0.6332
+193,G,Transactivation domain A (Gln-rich),-2.74631,2.45576,395,1.2094
+194,A,Transactivation domain A (Gln-rich),-0.07774,1.0903,395,1.3473
+195,Q,Transactivation domain A (Gln-rich),0.06905,1.01221,395,1.3806
+196,V,Transactivation domain A (Gln-rich),-0.72983,1.49088,396,0.8322
+197,Q,Transactivation domain A (Gln-rich),-0.40387,1.18672,417,0.6834
+198,Q,Transactivation domain A (Gln-rich),-0.01493,1.21737,440,0.3021
+199,D,Transactivation domain A (Gln-rich),-0.21186,1.29235,440,0.2287
+200,G,Transactivation domain A (Gln-rich),-0.56528,1.09257,440,1.4152
+201,S,Transactivation domain A (Gln-rich),0.49477,0.56866,440,0.4593
+202,G,Transactivation domain A (Gln-rich),0.19364,0.78384,440,0.782
+203,Q,Transactivation domain A (Gln-rich),0.42055,0.72384,440,0.513
+204,I,Transactivation domain A (Gln-rich),-1.0786,1.45616,440,1.4672
+205,Q,Transactivation domain A (Gln-rich),0.28442,0.92053,440,0.5689
+206,I,Transactivation domain A (Gln-rich),-0.11639,1.14342,440,0.801
+207,I,Transactivation domain A (Gln-rich),0.22094,0.53486,440,0.5755
+208,P,Transactivation domain A (Gln-rich),-0.04669,0.68354,440,0.3406
+209,G,Transactivation domain A (Gln-rich),-0.19736,1.09501,440,1.3428
+210,A,Transactivation domain A (Gln-rich),-0.3599,0.86804,440,1.0649
+211,N,Transactivation domain A (Gln-rich),0.46822,0.44068,440,0.6193
+212,Q,Transactivation domain A (Gln-rich),0.1341,0.97992,440,0.3021
+213,Q,Transactivation domain A (Gln-rich),0.37191,0.46455,440,0.3021
+214,I,Transactivation domain A (Gln-rich),-0.14536,1.1928,440,0.6709
+215,I,Transactivation domain A (Gln-rich),0.17106,0.80895,418,0.2813
+216,T,Transactivation domain A (Gln-rich),-0.25117,1.67651,418,0.5924
+217,N,Transactivation domain A (Gln-rich),-1.07889,1.463,418,0.6425
+218,R,Transactivation domain A (Gln-rich),-0.73798,1.60372,440,0.3809
+219,G,Transactivation domain A (Gln-rich),-0.40552,1.02468,440,1.5509
+220,S,Transactivation domain A (Gln-rich),-0.13666,1.03093,440,1.4263
+221,G,Transactivation domain A (Gln-rich),-0.05138,1.03939,440,1.7202
+222,G,Transactivation domain A (Gln-rich),0.50775,0.60105,440,0.6467
+223,N,Transactivation domain A (Gln-rich),0.41358,0.57463,440,0.3655
+224,I,Transactivation domain A (Gln-rich),0.28302,0.93416,440,0.4306
+225,I,Transactivation domain A (Gln-rich),-0.40418,1.24967,440,1.1593
+226,A,Transactivation domain A (Gln-rich),0.01205,0.89563,394,0.8477
+227,A,Transactivation domain A (Gln-rich),-0.54917,1.23716,440,0.3391
+228,M,Transactivation domain A (Gln-rich),-1.51314,2.85272,440,0.2066
+229,P,Transactivation domain A (Gln-rich),0.42923,0.40749,440,0.2123
+230,N,Transactivation domain A (Gln-rich),0.34939,0.62779,440,0.3637
+231,L,Transactivation domain A (Gln-rich),0.40925,0.50928,440,0.269
+232,L,Transactivation domain A (Gln-rich),0.02809,1.08517,440,0.7777
+233,Q,Transactivation domain A (Gln-rich),0.4961,0.35521,440,0.3021
+234,Q,Transactivation domain A (Gln-rich),0.11974,1.07127,440,0.6454
+235,A,Transactivation domain A (Gln-rich),0.64856,0.28206,440,0.188
+236,V,Transactivation domain A (Gln-rich),-0.1961,1.04981,440,0.4318
+237,P,Transactivation domain A (Gln-rich),-0.15206,1.27042,440,0.3102
+238,L,Transactivation domain A (Gln-rich),-1.04338,1.47012,440,0.9967
+239,Q,Transactivation domain A (Gln-rich),0.31699,0.94624,440,0.525
+240,G,Transactivation domain A (Gln-rich),-0.35617,1.22816,418,0.2649
+241,L,Transactivation domain A (Gln-rich),-0.94536,1.3136,396,0.9867
+242,A,Transactivation domain A (Gln-rich),-0.5551,1.211,395,1.6459
+243,N,Transactivation domain A (Gln-rich),-0.08101,0.87918,417,0.5793
+244,N,Transactivation domain A (Gln-rich),0.14122,1.01441,440,0.6355
+245,V,Transactivation domain A (Gln-rich),-0.49837,0.9832,440,1.799
+246,L,Transactivation domain A (Gln-rich),0.31355,0.86105,440,0.4536
+247,S,Transactivation domain A (Gln-rich),-0.05419,1.03679,440,1.0106
+248,G,Transactivation domain A (Gln-rich),0.01753,0.91179,440,0.7465
+249,Q,Transactivation domain A (Gln-rich),0.62415,0.41325,440,0.3021
+250,T,Transactivation domain A (Gln-rich),0.22237,0.9382,440,0.7507
+251,Q,Transactivation domain A (Gln-rich),0.42002,0.55634,440,0.6977
+252,Y,linker 252-260,-0.12435,0.74712,440,0.5243
+253,V,linker 252-260,-0.2913,1.19507,440,0.5563
+254,T,linker 252-260,-1.16406,1.68271,440,0.7679
+255,N,linker 252-260,0.56202,0.34871,440,0.1986
+256,V,linker 252-260,0.0622,1.2744,440,0.4369
+257,P,linker 252-260,0.27573,0.322,440,0.2123
+258,V,linker 252-260,-0.61127,1.19284,418,1.0332
+259,A,linker 252-260,-0.17774,1.0597,418,0.8847
+260,L,linker 252-260,0.49278,0.83279,440,0.269
+261,N,Transactivation domain B (Gln-rich),0.39179,0.62304,440,0.1986
+262,G,Transactivation domain B (Gln-rich),0.06261,0.49346,440,0.3891
+263,N,Transactivation domain B (Gln-rich),0.59029,0.33289,440,0.1986
+264,I,Transactivation domain B (Gln-rich),0.12194,1.34376,440,0.2386
+265,T,Transactivation domain B (Gln-rich),0.19799,0.90784,440,0.2233
+266,L,Transactivation domain B (Gln-rich),0.43373,0.3002,440,0.269
+267,L,Transactivation domain B (Gln-rich),0.22999,0.75727,440,0.4606
+268,P,Transactivation domain B (Gln-rich),0.18798,0.13201,440,0.2123
+269,V,Transactivation domain B (Gln-rich),0.60888,0.24791,440,0.1906
+270,N,Transactivation domain B (Gln-rich),-0.46805,1.17951,440,0.9282
+271,S,Transactivation domain B (Gln-rich),-0.33493,1.23912,417,1.2214
+272,V,Transactivation domain B (Gln-rich),-0.24588,1.12443,417,0.5395
+273,S,Transactivation domain B (Gln-rich),-1.02044,1.66603,303,1.334
+274,A,Transactivation domain B (Gln-rich),-0.1767,0.9965,418,1.1535
+275,A,Transactivation domain B (Gln-rich),0.23055,0.86123,418,0.2809
+276,T,Transactivation domain B (Gln-rich),-0.31693,1.08035,440,0.9673
+277,L,Transactivation domain B (Gln-rich),-0.8011,1.1844,417,1.1834
+278,T,Transactivation domain B (Gln-rich),-0.10088,0.58337,417,0.8252
+279,P,Transactivation domain B (Gln-rich),0.41773,0.46474,417,0.9323
+280,S,Transactivation domain B (Gln-rich),-0.03376,0.67812,417,1.1443
+281,S,Transactivation domain B (Gln-rich),0.75129,0.32168,417,0.5121
+282,Q,Transactivation domain B (Gln-rich),0.18816,0.94145,417,1.0034
+283,A,Transactivation domain B (Gln-rich),-0.06092,0.70444,417,1.4377
+284,V,Transactivation domain B (Gln-rich),-0.07494,1.54574,417,1.1012
+285,T,Transactivation domain B (Gln-rich),0.32048,0.80963,417,0.7772
+286,I,Transactivation domain B (Gln-rich),-0.67088,1.11049,417,1.835
+287,S,Transactivation domain B (Gln-rich),0.65626,0.31469,394,0.3733
+288,S,Transactivation domain B (Gln-rich),0.08679,0.94123,394,0.9465
+289,S,Transactivation domain B (Gln-rich),0.53764,0.46588,418,0.9306
+290,G,Transactivation domain B (Gln-rich),0.08258,0.85925,418,1.5668
+291,S,Transactivation domain B (Gln-rich),0.62702,0.408,418,1.3648
+292,Q,Transactivation domain B (Gln-rich),-0.38447,1.07499,418,1.7068
+293,E,Transactivation domain B (Gln-rich),-0.32307,1.05778,418,1.6534
+294,S,Transactivation domain B (Gln-rich),0.47494,0.72286,418,1.5428
+295,G,Transactivation domain B (Gln-rich),-0.53385,1.47906,418,1.9222
+296,S,Transactivation domain B (Gln-rich),0.44185,0.73324,418,1.8285
+297,Q,Transactivation domain B (Gln-rich),0.57122,0.54328,418,0.7341
+298,P,Transactivation domain B (Gln-rich),-0.29738,1.41777,418,1.6425
+299,V,Transactivation domain B (Gln-rich),-0.43467,1.25878,418,1.8062
+300,T,Transactivation domain B (Gln-rich),0.62943,0.41383,418,0.8466
+301,S,Transactivation domain B (Gln-rich),0.68362,0.56141,418,0.3965
+302,G,Transactivation domain B (Gln-rich),-0.02759,1.22916,418,1.8612
+303,T,Transactivation domain B (Gln-rich),-0.13735,0.92603,418,1.6309
+304,T,Transactivation domain B (Gln-rich),-0.2225,1.23804,418,1.7942
+305,I,Transactivation domain B (Gln-rich),-0.17225,1.03892,418,1.4753
+306,S,Transactivation domain B (Gln-rich),0.44029,0.47612,418,0.7844
+307,S,Transactivation domain B (Gln-rich),0.57684,0.36231,375,0.5561
+308,A,Transactivation domain B (Gln-rich),-0.27259,0.97601,375,0.855
+309,S,Transactivation domain B (Gln-rich),-0.76142,1.2987,375,2.3384
+310,L,Transactivation domain B (Gln-rich),-0.37071,1.04513,375,2.5375
+311,V,Transactivation domain B (Gln-rich),-0.87462,1.38345,375,1.7329
+312,S,Transactivation domain B (Gln-rich),-0.29558,1.02004,339,1.7723
+313,S,Transactivation domain B (Gln-rich),0.52294,0.83481,375,0.5476
+314,Q,Transactivation domain B (Gln-rich),-1.30746,1.73526,375,5.0523
+315,A,Transactivation domain B (Gln-rich),0.36102,0.76316,398,1.0306
+316,S,Transactivation domain B (Gln-rich),0.03152,1.34898,420,1.7372
+317,S,Transactivation domain B (Gln-rich),0.7167,0.41537,420,0.7385
+318,S,Transactivation domain B (Gln-rich),-0.5843,1.37693,420,1.1834
+319,S,Transactivation domain B (Gln-rich),0.10826,0.86689,420,1.9509
+320,F,Transactivation domain B (Gln-rich),-0.72778,1.39154,420,1.7036
+321,F,Transactivation domain B (Gln-rich),-0.31471,1.47691,420,1.3227
+322,T,Transactivation domain B (Gln-rich),0.52804,0.44357,398,0.5344
+323,N,Transactivation domain B (Gln-rich),0.26763,0.60294,398,0.4268
+324,A,Transactivation domain B (Gln-rich),0.44838,0.77686,420,0.6132
+325,N,Transactivation domain B (Gln-rich),-0.06728,1.21952,420,0.8398
+326,S,Transactivation domain B (Gln-rich),0.35276,0.69059,420,0.6795
+327,Y,Transactivation domain B (Gln-rich),-0.35099,1.58074,420,2.0532
+328,S,Transactivation domain B (Gln-rich),0.11391,0.88299,440,1.4719
+329,T,Transactivation domain B (Gln-rich),0.05761,1.03806,440,0.5805
+330,T,Transactivation domain B (Gln-rich),0.56857,0.31038,440,0.3169
+331,T,Transactivation domain B (Gln-rich),0.13833,1.0539,440,0.9919
+332,T,Transactivation domain B (Gln-rich),0.62267,0.23627,440,0.3954
+333,T,Transactivation domain B (Gln-rich),-0.11315,1.18027,440,0.9817
+334,S,Transactivation domain B (Gln-rich),0.10504,0.86018,440,1.4804
+335,N,Transactivation domain B (Gln-rich),0.18958,0.77268,440,0.9201
+336,M,Transactivation domain B (Gln-rich),-0.71543,1.43256,440,1.6999
+337,G,Transactivation domain B (Gln-rich),-0.07998,0.77037,440,1.1101
+338,I,Transactivation domain B (Gln-rich),-0.42006,1.13197,440,1.5264
+339,M,Transactivation domain B (Gln-rich),-0.64167,1.71747,440,1.2115
+340,N,Transactivation domain B (Gln-rich),0.3096,0.40186,440,1.1457
+341,F,Transactivation domain B (Gln-rich),-0.60163,1.50605,440,1.9296
+342,T,Transactivation domain B (Gln-rich),-0.44845,1.23274,440,1.235
+343,T,Transactivation domain B (Gln-rich),-0.06765,1.12046,440,2.1296
+344,S,Transactivation domain B (Gln-rich),0.28522,0.80407,440,1.1633
+345,G,Transactivation domain B (Gln-rich),0.22635,0.81404,440,1.1519
+346,S,Transactivation domain B (Gln-rich),-0.0357,0.91294,440,1.2243
+347,S,Transactivation domain B (Gln-rich),-0.95262,1.58023,440,2.4283
+348,G,Transactivation domain B (Gln-rich),-0.00177,1.22202,373,1.3389
+349,T,Transactivation domain B (Gln-rich),0.45744,0.45672,395,1.066
+350,N,Transactivation domain B (Gln-rich),-0.05086,1.10348,395,1.3685
+351,S,Transactivation domain B (Gln-rich),-1.28153,1.75233,375,1.761
+352,Q,Transactivation domain B (Gln-rich),0.40363,0.61951,375,0.4438
+353,G,Transactivation domain B (Gln-rich),-1.41204,1.81984,375,1.8628
+354,Q,Transactivation domain B (Gln-rich),0.44145,0.71092,375,1.3286
+355,T,Transactivation domain B (Gln-rich),0.49659,0.5314,375,0.3808
+356,P,Transactivation domain B (Gln-rich),-0.19995,1.05518,372,1.5698
+357,Q,Transactivation domain B (Gln-rich),-0.22684,1.17313,395,1.9294
+358,R,Transactivation domain B (Gln-rich),-0.56431,1.50989,395,0.3949
+359,V,Transactivation domain B (Gln-rich),-0.27092,0.93618,395,2.0218
+360,S,Transactivation domain B (Gln-rich),-0.17618,1.21419,395,1.8207
+361,G,Transactivation domain B (Gln-rich),-0.10167,0.88118,350,1.6
+362,L,Transactivation domain B (Gln-rich),-0.72248,1.31607,372,2.4327
+363,Q,Transactivation domain B (Gln-rich),0.24749,0.88252,372,0.7427
+364,G,Transactivation domain B (Gln-rich),-0.40419,0.78078,395,1.8116
+365,S,Transactivation domain B (Gln-rich),0.28664,0.7346,395,1.8182
+366,D,Transactivation domain B (Gln-rich),-0.61839,1.11022,398,0.6629
+367,A,Transactivation domain B (Gln-rich),-0.18408,1.3067,398,1.3848
+368,L,Transactivation domain B (Gln-rich),-0.20968,0.86447,398,1.9304
+369,N,Transactivation domain B (Gln-rich),-0.63181,1.25034,238,1.4469
+370,I,Transactivation domain B (Gln-rich),-1.20704,1.13701,238,1.5932
+371,Q,Transactivation domain B (Gln-rich),0.31061,0.86497,259,1.4463
+372,Q,Transactivation domain B (Gln-rich),-0.15732,1.25338,350,0.9305
+373,N,Transactivation domain B (Gln-rich),-0.66003,1.31672,350,0.9646
+374,Q,Transactivation domain B (Gln-rich),0.25233,0.8428,372,1.0033
+375,T,Transactivation domain B (Gln-rich),-0.2992,0.94675,349,1.1927
+376,S,Transactivation domain B (Gln-rich),-0.04672,1.01948,349,1.3396
+377,G,Transactivation domain B (Gln-rich),0.32004,0.64643,349,0.5508
+378,G,Transactivation domain B (Gln-rich),-0.18658,0.89486,372,0.9964
+379,S,Transactivation domain B (Gln-rich),-0.26894,0.81189,372,1.867
+380,L,Transactivation domain B (Gln-rich),-0.04085,0.70759,372,0.634
+381,Q,Transactivation domain B (Gln-rich),0.75298,0.45247,395,0.7826
+382,A,Transactivation domain B (Gln-rich),-0.52191,1.30614,418,7.7077
+383,G,Transactivation domain B (Gln-rich),-0.4335,1.3712,418,2.8151
+384,Q,Transactivation domain B (Gln-rich),0.5198,0.72598,418,0.6355
+385,Q,Transactivation domain B (Gln-rich),0.35692,1.30503,418,1.5023
+386,K,Transactivation domain B (Gln-rich),-1.07078,1.53721,440,1.8031
+387,E,Transactivation domain B (Gln-rich),-0.07642,1.28939,440,1.9962
+388,G,Transactivation domain B (Gln-rich),0.01872,0.92054,440,2.0611
+389,E,Transactivation domain B (Gln-rich),-0.39945,0.99078,440,0.8268
+390,Q,Transactivation domain B (Gln-rich),0.79091,0.46448,418,1.0755
+391,N,Transactivation domain B (Gln-rich),0.18499,0.83851,418,1.6501
+392,Q,Transactivation domain B (Gln-rich),0.45574,0.7901,352,0.9471
+393,Q,Transactivation domain B (Gln-rich),0.63995,0.38464,306,1.3834
+394,T,Transactivation domain B (Gln-rich),-1.2049,1.40512,284,1.0545
+395,Q,Transactivation domain B (Gln-rich),0.62266,0.46867,375,0.4283
+396,Q,Transactivation domain B (Gln-rich),0.53207,0.5844,398,0.7964
+397,Q,Transactivation domain B (Gln-rich),0.60247,0.64624,398,0.4232
+398,Q,Transactivation domain B (Gln-rich),0.49631,1.06996,398,0.4232
+399,I,Transactivation domain B (Gln-rich),-1.06451,1.67809,398,0.2443
+400,L,Transactivation domain B (Gln-rich),0.52794,0.36389,398,0.3798
+401,I,Transactivation domain B (Gln-rich),-0.46702,1.24711,398,1.0962
+402,Q,Transactivation domain B (Gln-rich),0.357,0.38625,420,0.3728
+403,P,Transactivation domain B (Gln-rich),0.05006,0.57975,440,0.2123
+404,Q,Transactivation domain B (Gln-rich),0.28122,0.33139,440,0.7086
+405,L,Transactivation domain B (Gln-rich),-0.52653,1.28372,420,0.9272
+406,V,Transactivation domain B (Gln-rich),0.10073,0.92084,420,0.7096
+407,Q,Transactivation domain B (Gln-rich),0.40806,0.36687,420,0.3728
+408,G,Transactivation domain B (Gln-rich),-0.50053,1.34556,420,1.2145
+409,G,Transactivation domain B (Gln-rich),0.26701,0.87317,440,0.4557
+410,Q,Transactivation domain B (Gln-rich),0.17248,0.63758,418,1.3089
+411,A,Transactivation domain B (Gln-rich),-0.4798,1.22521,418,1.4065
+412,L,Transactivation domain B (Gln-rich),-1.40346,2.06298,395,1.1166
+413,Q,Transactivation domain B (Gln-rich),0.44208,0.58579,395,0.6048
+414,A,Transactivation domain B (Gln-rich),0.03441,0.84473,395,1.065
+415,L,Transactivation domain B (Gln-rich),0.11071,0.687,395,0.5753
+416,Q,Transactivation domain B (Gln-rich),0.32912,0.49036,395,0.3417
+417,A,Transactivation domain B (Gln-rich),-0.118,1.31939,417,0.5543
+418,A,Transactivation domain B (Gln-rich),-0.01278,1.0232,417,1.2468
+419,P,Transactivation domain B (Gln-rich),-0.70925,1.60919,417,1.3682
+420,L,Transactivation domain B (Gln-rich),-0.00287,0.80564,397,1.5066
+421,S,Transactivation domain B (Gln-rich),-0.11032,1.04246,397,0.9548
+422,G,Transactivation domain B (Gln-rich),0.1506,1.2914,440,0.244
+423,Q,Transactivation domain B (Gln-rich),0.32189,0.49157,440,0.8505
+424,T,Transactivation domain B (Gln-rich),-0.05594,0.87004,440,0.9542
+425,F,Transactivation domain B (Gln-rich),0.09937,0.96272,440,0.481
+426,T,Transactivation domain B (Gln-rich),-0.20058,1.11086,440,0.807
+427,T,Transactivation domain B (Gln-rich),-0.04245,1.24032,440,0.5959
+428,Q,Transactivation domain B (Gln-rich),0.26942,0.42454,394,0.7812
+429,A,Transactivation domain B (Gln-rich),-0.29663,1.13365,394,0.2858
+430,I,Transactivation domain B (Gln-rich),-0.51208,1.63057,394,0.9152
+431,S,Transactivation domain B (Gln-rich),-0.19741,1.07051,394,1.2138
+432,Q,Transactivation domain B (Gln-rich),0.3385,0.47836,440,0.3021
+433,E,Transactivation domain B (Gln-rich),-1.30931,1.95349,440,1.3259
+434,T,Transactivation domain B (Gln-rich),-2.05493,2.26555,440,1.073
+435,L,Transactivation domain B (Gln-rich),0.161,0.47919,440,0.7654
+436,Q,Transactivation domain B (Gln-rich),0.53779,0.45591,440,0.7439
+437,N,Transactivation domain B (Gln-rich),0.35571,0.54291,440,0.3573
+438,L,Transactivation domain B (Gln-rich),-0.1686,1.11257,440,1.0275
+439,Q,Transactivation domain B (Gln-rich),0.49432,0.40783,440,0.3021
+440,L,Transactivation domain B (Gln-rich),-0.58285,1.20021,440,1.0046
+441,Q,Transactivation domain B (Gln-rich),0.11638,1.32344,395,0.5687
+442,A,Transactivation domain B (Gln-rich),-0.63881,1.67361,397,0.3676
+443,V,Transactivation domain B (Gln-rich),-1.0051,1.53988,420,1.5186
+444,P,Transactivation domain B (Gln-rich),-0.21103,1.51476,440,0.5081
+445,N,Transactivation domain B (Gln-rich),0.30611,0.58021,440,0.4018
+446,S,Transactivation domain B (Gln-rich),-0.13231,0.94896,440,1.8544
+447,G,Transactivation domain B (Gln-rich),-0.1361,1.60621,418,0.8963
+448,P,Transactivation domain B (Gln-rich),-0.10967,1.25709,440,0.389
+449,I,Transactivation domain B (Gln-rich),0.34986,0.38511,440,0.1932
+450,I,Transactivation domain B (Gln-rich),-0.14325,1.23413,440,0.8948
+451,I,Transactivation domain B (Gln-rich),0.1442,0.54339,440,0.3776
+452,R,Transactivation domain B (Gln-rich),0.35729,0.40447,420,0.2345
+453,T,Transactivation domain B (Gln-rich),-0.50212,1.95334,375,1.0496
+454,P,Transactivation domain B (Gln-rich),-0.43382,1.87841,373,0.2459
+455,T,Transactivation domain B (Gln-rich),-0.3083,1.40347,418,0.5905
+456,V,Transactivation domain B (Gln-rich),-0.90703,1.68321,440,0.8464
+457,G,Transactivation domain B (Gln-rich),-0.03752,0.92188,440,0.63
+458,P,Transactivation domain B (Gln-rich),0.03221,0.64599,440,0.9126
+459,N,Transactivation domain B (Gln-rich),0.08842,0.39514,440,0.427
+460,G,Transactivation domain B (Gln-rich),0.38271,0.50647,440,0.244
+461,Q,Transactivation domain B (Gln-rich),0.35554,0.53655,440,0.54
+462,V,Transactivation domain B (Gln-rich),0.34249,0.61749,440,0.5451
+463,S,Transactivation domain B (Gln-rich),0.21552,0.89166,440,0.4202
+464,W,Transactivation domain B (Gln-rich),-3.91708,0.95588,440,0.7457
+465,Q,Transactivation domain B (Gln-rich),0.29183,0.32947,440,0.51
+466,T,Transactivation domain B (Gln-rich),0.49473,0.36492,440,0.276
+467,L,Transactivation domain B (Gln-rich),-1.38149,1.77329,440,0.7107
+468,Q,Transactivation domain B (Gln-rich),0.41364,0.28052,440,0.3021
+469,L,Transactivation domain B (Gln-rich),0.35186,0.30452,440,0.4646
+470,Q,Transactivation domain B (Gln-rich),0.28967,0.6088,352,0.5148
+471,N,Transactivation domain B (Gln-rich),-0.00862,1.08455,352,0.3228
+472,L,Transactivation domain B (Gln-rich),-0.17772,1.57614,352,1.192
+473,Q,Transactivation domain B (Gln-rich),0.14468,0.66591,352,0.5148
+474,V,Transactivation domain B (Gln-rich),-0.19886,1.3527,372,0.5157
+475,Q,Transactivation domain B (Gln-rich),0.50744,0.4096,440,0.3021
+476,N,Transactivation domain B (Gln-rich),-0.15587,0.94965,440,0.671
+477,P,Transactivation domain B (Gln-rich),-0.22991,1.24769,418,0.2228
+478,Q,Transactivation domain B (Gln-rich),-0.56513,1.52458,440,2.4587
+479,A,Transactivation domain B (Gln-rich),-0.04256,0.85312,440,1.1249
+480,Q,Transactivation domain B (Gln-rich),0.44204,0.42331,440,1.3454
+481,T,Transactivation domain B (Gln-rich),0.36887,0.51155,418,0.7145
+482,I,Transactivation domain B (Gln-rich),0.09881,0.62259,440,0.2281
+483,T,Transactivation domain B (Gln-rich),-0.00807,0.98634,440,0.4436
+484,L,Transactivation domain B (Gln-rich),0.3212,0.50752,440,0.4646
+485,A,Transactivation domain B (Gln-rich),-0.12905,1.17917,440,0.4543
+486,P,Transactivation domain B (Gln-rich),-0.01139,1.13648,440,0.5287
+487,M,Transactivation domain B (Gln-rich),-0.66505,1.5813,440,1.5158
+488,Q,Transactivation domain B (Gln-rich),0.36158,0.44867,440,1.3082
+489,G,Transactivation domain B (Gln-rich),-0.21714,1.09593,372,1.0875
+490,V,Transactivation domain B (Gln-rich),0.09315,0.82202,372,0.6662
+491,S,Transactivation domain B (Gln-rich),0.03414,0.9748,418,0.5814
+492,L,Transactivation domain B (Gln-rich),0.06537,0.7803,418,1.2809
+493,G,Transactivation domain B (Gln-rich),-0.48982,1.39619,418,1.4518
+494,Q,Transactivation domain B (Gln-rich),0.14402,0.73672,418,1.025
+495,T,Transactivation domain B (Gln-rich),0.27777,0.66447,418,1.4521
+496,S,Transactivation domain C (highly charged),-0.87143,1.5781,418,1.0365
+497,S,Transactivation domain C (highly charged),-0.21753,1.4098,418,2.011
+498,S,Transactivation domain C (highly charged),0.20542,0.71025,395,1.12
+499,N,Transactivation domain C (highly charged),-0.42918,1.2068,395,2.1534
+500,T,Transactivation domain C (highly charged),0.48309,0.62664,372,0.621
+501,T,Transactivation domain C (highly charged),-0.56407,1.90539,395,1.8037
+502,L,Transactivation domain C (highly charged),-0.03701,1.02512,372,0.6371
+503,T,Transactivation domain C (highly charged),0.04827,0.95646,372,0.9956
+504,P,Transactivation domain C (highly charged),-0.371,1.24529,349,0.4552
+505,I,Transactivation domain C (highly charged),-0.19397,1.37888,327,0.3799
+506,A,Transactivation domain C (highly charged),-0.13355,1.11472,304,0.4312
+507,S,Transactivation domain C (highly charged),0.20975,0.51494,304,0.4425
+508,A,Transactivation domain C (highly charged),-0.33617,1.80224,235,1.164
+509,A,Transactivation domain C (highly charged),-0.32001,1.3425,394,0.4493
+510,S,Transactivation domain C (highly charged),-0.56278,1.44386,394,0.5144
+511,I,Transactivation domain C (highly charged),-1.31607,1.72623,394,1.8642
+512,P,Transactivation domain C (highly charged),-0.10435,1.24807,417,0.3296
+513,A,Transactivation domain C (highly charged),-0.39917,1.39079,418,1.4297
+514,G,Transactivation domain C (highly charged),0.13801,0.81438,418,0.6075
+515,T,Transactivation domain C (highly charged),0.55022,0.39727,418,0.4716
+516,V,Transactivation domain C (highly charged),0.40016,0.40047,418,0.2713
+517,T,Transactivation domain C (highly charged),0.45819,0.27297,418,0.2655
+518,V,Transactivation domain C (highly charged),0.34667,0.24069,418,0.1996
+519,N,Transactivation domain C (highly charged),0.2639,0.42354,418,0.426
+520,A,Transactivation domain C (highly charged),0.48243,0.32868,418,0.4731
+521,A,Transactivation domain C (highly charged),0.43634,0.30252,418,0.4756
+522,Q,Transactivation domain C (highly charged),0.17281,0.36127,418,0.8982
+523,L,Transactivation domain C (highly charged),0.10707,0.14787,395,0.3206
+524,S,Transactivation domain C (highly charged),0.49706,0.21924,417,0.5713
+525,S,Transactivation domain C (highly charged),0.36847,0.5766,417,0.7346
+526,M,Transactivation domain C (highly charged),-0.48755,1.34577,440,0.8574
+527,P,Transactivation domain C (highly charged),0.05358,0.90303,440,0.7111
+528,G,Transactivation domain C (highly charged),-0.102,0.51002,440,0.5842
+529,L,Transactivation domain C (highly charged),0.2343,0.43162,440,0.5028
+530,Q,Transactivation domain C (highly charged),0.22183,0.49812,440,0.6527
+531,T,Transactivation domain C (highly charged),0.28433,0.47558,440,0.2304
+532,I,Transactivation domain C (highly charged),0.29675,0.46512,440,0.2786
+533,N,Transactivation domain C (highly charged),0.4167,0.3379,440,0.3819
+534,L,Transactivation domain C (highly charged),0.19277,0.40278,440,0.6821
+535,S,Transactivation domain C (highly charged),-0.62852,1.24532,440,0.8822
+536,A,Transactivation domain C (highly charged),0.22079,0.59447,440,0.2602
+537,L,Transactivation domain C (highly charged),0.31136,0.28507,440,0.269
+538,G,Transactivation domain C (highly charged),0.16771,0.68431,440,0.4267
+539,T,Transactivation domain C (highly charged),-0.86007,1.42531,417,0.7655
+540,S,Transactivation domain C (highly charged),0.03519,1.14495,440,0.6933
+541,G,Transactivation domain C (highly charged),0.18585,0.45763,440,0.4267
+542,I,Transactivation domain C (highly charged),0.06902,0.79843,440,0.4645
+543,Q,Transactivation domain C (highly charged),0.21291,1.04683,440,1.1536
+544,V,Transactivation domain C (highly charged),-0.31736,1.28308,440,0.6358
+545,H,Transactivation domain C (highly charged),0.29322,0.87011,440,0.4181
+546,P,Transactivation domain C (highly charged),-1.17439,2.43935,420,1.1348
+547,I,Transactivation domain C (highly charged),-1.14235,1.85031,420,1.7477
+548,Q,Transactivation domain C (highly charged),-1.07144,1.98824,420,1.1061
+549,G,Transactivation domain C (highly charged),-0.29428,1.51273,398,1.0323
+550,L,Transactivation domain C (highly charged),-0.16069,1.41991,420,1.386
+551,P,Transactivation domain C (highly charged),0.34163,0.35387,420,0.2573
+552,L,Transactivation domain C (highly charged),-0.37205,1.235,440,1.1529
+553,A,Transactivation domain C (highly charged),-0.73276,1.62667,440,0.5231
+554,I,Transactivation domain C (highly charged),0.40684,0.80701,440,0.3739
+555,A,Transactivation domain C (highly charged),0.11585,1.04839,440,0.5902
+556,N,Transactivation domain C (highly charged),0.41392,0.60356,440,0.2578
+557,A,Transactivation domain C (highly charged),-0.29648,1.2967,440,1.013
+558,P,Transactivation domain C (highly charged),-1.51659,1.90511,440,1.729
+559,G,Transactivation domain C (highly charged),0.73025,0.34343,418,0.2442
+560,D,Transactivation domain C (highly charged),-0.09701,1.17902,418,1.0562
+561,H,Transactivation domain C (highly charged),-0.23731,1.79636,396,0.8813
+562,G,Transactivation domain C (highly charged),-0.8375,1.53447,418,2.2838
+563,A,Transactivation domain C (highly charged),-0.47159,1.23912,418,2.9244
+564,Q,Transactivation domain C (highly charged),0.1088,0.92451,395,1.6864
+565,L,Transactivation domain C (highly charged),0.38272,0.9028,395,0.6941
+566,G,Transactivation domain C (highly charged),-1.15182,1.89239,395,2.0922
+567,L,Transactivation domain C (highly charged),-0.12037,1.08751,395,1.902
+568,H,Transactivation domain C (highly charged),-0.23897,1.47487,395,1.1528
+569,G,Transactivation domain C (highly charged),0.02218,0.91152,395,1.3094
+570,A,Transactivation domain C (highly charged),-0.36557,1.28898,440,2.1652
+571,G,Transactivation domain C (highly charged),-0.13396,1.43794,418,1.3283
+572,G,Transactivation domain C (highly charged),0.5601,0.58512,418,1.0424
+573,D,Transactivation domain C (highly charged),0.18045,0.88772,398,0.5104
+574,G,Transactivation domain C (highly charged),0.41912,0.58109,398,1.0791
+575,I,Transactivation domain C (highly charged),-1.19474,1.13888,398,1.9198
+576,H,Transactivation domain C (highly charged),-1.98731,2.28905,375,2.06
+577,D,Transactivation domain C (highly charged),0.07303,0.95951,398,0.4897
+578,D,Transactivation domain C (highly charged),-0.42136,1.25329,398,1.9163
+579,T,Transactivation domain C (highly charged),-0.5276,1.36151,398,2.4254
+580,A,Transactivation domain C (highly charged),0.30319,0.70747,398,1.6066
+581,G,Transactivation domain C (highly charged),-0.64607,1.20581,398,1.9882
+582,G,Transactivation domain C (highly charged),-0.67489,1.38751,398,1.2192
+583,E,Transactivation domain C (highly charged),-0.62123,1.88872,381,1.3895
+584,E,Transactivation domain C (highly charged),0.07486,0.99324,420,1.5458
+585,G,Transactivation domain C (highly charged),0.45142,0.88356,420,1.3276
+586,E,Transactivation domain C (highly charged),0.29905,0.58382,420,0.9179
+587,N,Transactivation domain C (highly charged),-0.86634,1.03163,420,1.6043
+588,S,Transactivation domain C (highly charged),0.5618,0.70669,420,0.61
+589,P,Transactivation domain C (highly charged),-0.10742,1.28215,420,1.0009
+590,D,Transactivation domain C (highly charged),-0.19566,1.11294,397,1.724
+591,A,Transactivation domain C (highly charged),-0.55848,1.50179,397,1.7715
+592,Q,Transactivation domain C (highly charged),0.07477,0.98825,398,0.9831
+593,P,Transactivation domain C (highly charged),0.41546,0.39863,353,0.4233
+594,Q,Transactivation domain C (highly charged),0.26263,0.76843,394,1.5795
+595,A,Transactivation domain C (highly charged),-1.11418,1.76571,417,1.8571
+596,G,Transactivation domain C (highly charged),-0.09418,1.35315,440,1.2911
+597,R,Transactivation domain C (highly charged),0.20519,0.69492,440,0.2576
+598,R,Transactivation domain C (highly charged),0.11246,1.04619,440,0.6058
+599,T,Transactivation domain C (highly charged),-1.10627,1.53026,440,2.1456
+600,R,Transactivation domain C (highly charged),0.48603,0.38089,440,0.6046
+601,R,Transactivation domain C (highly charged),0.48234,0.29345,440,0.263
+602,E,Transactivation domain C (highly charged),0.41799,0.47998,440,0.7418
+603,A,Transactivation domain C (highly charged),0.74181,0.30272,440,0.2351
+604,C,Transactivation domain C (highly charged),0.11139,0.8325,440,0.49
+605,T,Transactivation domain C (highly charged),0.61276,0.40323,440,0.3169
+606,C,Transactivation domain C (highly charged),0.02544,0.6936,440,0.2391
+607,P,Transactivation domain C (highly charged),0.44291,0.35657,440,0.3354
+608,Y,Transactivation domain C (highly charged),-0.36393,1.7034,440,1.5235
+609,C,Transactivation domain C (highly charged),0.04952,0.33933,440,0.2391
+610,K,Transactivation domain C (highly charged),0.37284,0.69302,440,0.5465
+611,D,linker 611-625,0.06677,0.87349,440,0.7743
+612,S,linker 611-625,-0.73334,1.66445,440,1.8371
+613,E,linker 611-625,0.51467,0.55895,440,0.5885
+614,G,linker 611-625,0.5417,0.34031,440,0.4126
+615,R,linker 611-625,0.44848,0.24689,440,0.3968
+616,G,linker 611-625,-1.44414,1.6851,418,4.0742
+617,S,linker 611-625,0.43508,1.06896,395,0.7659
+618,G,linker 611-625,0.48726,0.46542,395,0.5177
+619,D,linker 611-625,-0.2075,1.29919,440,0.482
+620,P,linker 611-625,0.19924,0.66231,440,0.4735
+621,G,linker 611-625,0.3284,0.45712,440,0.7717
+622,K,linker 611-625,0.11986,0.65721,440,0.4318
+623,K,linker 611-625,0.27803,0.31227,440,0.2486
+624,K,linker 611-625,0.35904,0.33299,440,0.5604
+625,Q,linker 611-625,0.40841,0.45705,440,0.7117
+626,H,C2H2-type 1,0.22313,0.33578,440,0.2803
+627,I,C2H2-type 1,0.52684,0.36346,440,0.2281
+628,C,C2H2-type 1,-0.00114,0.3627,440,0.2391
+629,H,C2H2-type 1,0.21186,0.8603,440,0.2476
+630,I,C2H2-type 1,-1.17643,1.92879,440,1.1054
+631,Q,C2H2-type 1,-1.90638,2.27423,440,0.9352
+632,G,C2H2-type 1,0.16982,0.13894,440,0.244
+633,C,C2H2-type 1,-0.0008,0.18808,440,0.49
+634,G,C2H2-type 1,-0.08348,1.09389,440,0.4475
+635,K,C2H2-type 1,0.11619,0.15764,440,0.5631
+636,V,C2H2-type 1,0.20501,0.5284,440,0.2418
+637,Y,C2H2-type 1,0.10869,0.23023,440,0.7898
+638,G,C2H2-type 1,0.19422,0.28124,418,0.5323
+639,K,C2H2-type 1,-0.21277,1.58739,418,0.554
+640,T,C2H2-type 1,0.43324,0.42268,418,0.2335
+641,S,C2H2-type 1,0.31185,0.2105,418,0.1962
+642,H,C2H2-type 1,0.03258,0.49051,418,0.1904
+643,L,C2H2-type 1,0.15311,0.28568,418,0.2712
+644,R,C2H2-type 1,0.17741,0.38075,418,0.338
+645,A,C2H2-type 1,0.20915,0.49194,418,0.2883
+646,H,C2H2-type 1,0.05419,0.41917,418,0.249
+647,L,C2H2-type 1,0.28049,0.42575,418,0.5101
+648,R,C2H2-type 1,0.14213,0.25873,418,0.1989
+649,W,C2H2-type 1,-2.58717,1.39406,418,0.3597
+650,H,C2H2-type 1,0.04895,0.25076,418,0.2695
+651,T,linker 651-655,0.15598,0.18178,418,0.2178
+652,G,linker 651-655,0.13966,0.21264,440,0.5887
+653,E,linker 651-655,-0.35433,2.27495,440,0.5885
+654,R,linker 651-655,-0.1383,0.7953,440,0.3325
+655,P,linker 651-655,0.0865,0.34692,440,0.2123
+656,F,C2H2-type 2,0.25712,0.27357,420,0.352
+657,M,C2H2-type 2,-2.07887,1.70909,420,1.006
+658,C,C2H2-type 2,0.13961,0.32821,420,0.2989
+659,T,C2H2-type 2,-1.55692,1.65952,420,2.084
+660,W,C2H2-type 2,-0.17638,1.27126,440,0.6057
+661,S,C2H2-type 2,-2.3369,2.04882,418,1.7868
+662,Y,C2H2-type 2,-0.93275,1.48433,418,1.4345
+663,C,C2H2-type 2,-0.0002,0.42367,418,0.2407
+664,G,C2H2-type 2,0.37176,0.22506,418,0.3836
+665,K,C2H2-type 2,0.12817,0.50886,418,0.6342
+666,R,C2H2-type 2,0.3849,0.27508,418,0.29
+667,F,C2H2-type 2,0.14429,0.34287,418,0.5587
+668,T,C2H2-type 2,0.33598,0.26154,418,0.2335
+669,R,C2H2-type 2,0.08499,0.31288,418,0.362
+670,S,C2H2-type 2,0.66084,0.23768,418,0.1962
+671,D,C2H2-type 2,0.06191,0.23987,418,0.3619
+672,E,C2H2-type 2,-0.5781,2.1397,418,0.5972
+673,L,C2H2-type 2,0.07286,0.4345,418,0.4185
+674,Q,C2H2-type 2,0.33202,0.59369,418,0.6821
+675,R,C2H2-type 2,0.04783,0.20349,418,0.3874
+676,H,C2H2-type 2,-0.20134,1.09474,440,0.2361
+677,K,C2H2-type 2,0.15609,0.81768,440,0.4346
+678,R,C2H2-type 2,0.07499,0.39877,440,0.2752
+679,T,C2H2-type 2,0.38239,0.29235,440,0.2304
+680,H,C2H2-type 2,0.0727,0.25064,440,0.2492
+681,T,linker 681-685,0.22689,0.23418,440,0.2304
+682,G,linker 681-685,0.15036,0.14403,440,0.244
+683,E,linker 681-685,0.06078,0.23895,440,0.251
+684,K,linker 681-685,0.07784,0.27973,440,0.2486
+685,K,linker 681-685,0.17064,0.93346,440,0.2486
+686,F,C2H2-type 3,0.11458,0.48667,440,0.2792
+687,A,C2H2-type 3,-0.78448,1.7408,440,1.5906
+688,C,C2H2-type 3,0.0236,0.5491,440,0.2391
+689,P,C2H2-type 3,-0.38412,1.5229,440,0.5673
+690,E,C2H2-type 3,0.12323,0.937,440,0.4098
+691,C,C2H2-type 3,0.05706,0.15833,440,0.2391
+692,P,C2H2-type 3,0.45819,0.4788,440,0.2123
+693,K,C2H2-type 3,0.20432,0.24855,440,0.2486
+694,R,C2H2-type 3,0.50076,0.37109,440,0.198
+695,F,C2H2-type 3,0.05788,0.10707,440,0.2792
+696,M,C2H2-type 3,0.14015,1.10207,440,0.1832
+697,R,C2H2-type 3,0.06055,0.2027,440,0.198
+698,S,C2H2-type 3,0.40588,0.3359,440,0.1953
+699,D,C2H2-type 3,0.03689,0.07463,440,0.2287
+700,H,C2H2-type 3,0.05216,0.2503,440,0.1898
+701,L,C2H2-type 3,0.09022,0.08963,440,0.269
+702,S,C2H2-type 3,0.66353,0.32182,440,0.1953
+703,K,C2H2-type 3,0.03411,0.55551,440,0.2486
+704,H,C2H2-type 3,0.01058,0.0176,440,0.1898
+705,I,C2H2-type 3,0.48481,0.26685,440,0.1932
+706,K,C2H2-type 3,0.22423,0.29092,440,0.2486
+707,T,C2H2-type 3,0.22279,0.19105,440,0.1887
+708,H,C2H2-type 3,0.00893,0.00784,440,0.1898
+709,Q,Domain D,-0.93959,2.07454,440,1.5658
+710,N,Domain D,0.53483,0.3377,440,0.1986
+711,K,Domain D,0.33614,0.24749,440,0.2486
+712,K,Domain D,0.46145,0.27366,440,0.2486
+713,G,Domain D,-0.77187,1.68199,440,0.8564
+714,G,Domain D,-1.26685,1.85433,440,2.2544
+715,P,Domain D,-0.60152,1.17466,440,2.1698
+716,G,Domain D,-0.8052,1.46993,440,2.0535
+717,V,Domain D,-0.6004,1.20001,395,0.7462
+718,A,Domain D,0.07573,0.83964,418,1.7336
+719,L,Domain D,-0.57319,0.93945,418,1.4763
+720,S,Domain D,-0.77258,1.39194,395,2.1826
+721,V,Domain D,0.13483,0.92797,417,1.062
+722,G,Domain D,-1.02119,1.24529,417,2.0777
+723,T,Domain D,-0.08925,0.78451,440,1.6031
+724,L,Domain D,-0.92822,1.42767,440,1.3643
+725,P,Domain D,-0.59272,1.40382,440,1.8469
+726,L,Domain D,-0.90958,1.83484,440,2.092
+727,D,Domain D,-0.18063,1.91083,440,1.8545
+728,S,Domain D,-0.0321,0.78176,440,1.3086
+729,G,Domain D,0.08778,0.93935,440,1.6197
+730,A,Domain D,0.42164,0.63671,417,0.6141
+731,G,Domain D,-0.30288,0.91142,440,2.5965
+732,S,Domain D,0.0768,0.91343,440,1.7632
+733,E,Domain D,-0.37611,0.90233,440,1.8787
+734,G,Domain D,0.36375,0.61601,402,1.8849
+735,S,Domain D,0.09834,0.9137,402,1.9937
+736,G,Domain D,0.06931,0.98661,418,2.596
+737,T,Domain D,-0.55467,1.33837,418,1.9835
+738,A,Domain D,-0.4603,1.42318,398,2.077
+739,T,Domain D,-0.02738,0.8442,398,1.3114
+740,P,Domain D,-0.47539,1.41993,398,2.0526
+741,S,Domain D,0.07022,0.93538,398,1.5838
+742,A,Domain D,0.32943,0.63611,398,1.4368
+743,L,Domain D,0.09394,0.77475,398,1.0858
+744,I,Domain D,-0.02473,1.12531,398,0.9731
+745,T,Domain D,-0.8242,1.42096,440,1.8287
+746,T,Domain D,-0.0771,0.83676,440,1.4365
+747,N,Domain D,-0.29728,0.96252,440,0.6622
+748,M,Domain D,-0.42309,1.40904,440,0.5891
+749,V,Domain D,0.20819,0.56104,440,0.3717
+750,A,Domain D,0.10756,0.70306,440,0.5244
+751,M,Domain D,-0.35886,1.12444,440,0.2066
+752,E,Domain D,0.33516,0.47657,440,0.4028
+753,A,Domain D,-0.11657,0.85277,440,0.7461
+754,I,Domain D,0.32551,0.47572,440,0.3313
+755,C,Domain D,-1.16531,2.76476,440,0.5002
+756,P,Domain D,0.05912,0.89242,440,0.585
+757,E,Domain D,0.13051,0.91436,440,0.8955
+758,G,Domain D,0.03303,0.87732,440,0.4359
+759,I,Domain D,0.38057,0.63994,440,0.259
+760,A,Domain D,0.47808,0.44138,440,0.2225
+761,R,Domain D,0.4343,0.50524,440,0.198
+762,L,Domain D,0.28828,0.35902,440,0.269
+763,A,Domain D,0.11034,0.8539,418,0.2508
+764,N,Domain D,-1.30124,1.50916,440,1.4347
+765,S,Domain D,-0.22444,1.50486,440,1.0545
+766,G,Domain D,0.37687,0.36536,440,0.244
+767,I,Domain D,0.02433,0.753,440,0.4118
+768,N,Domain D,-0.45964,1.55218,417,0.7118
+769,V,Domain D,0.31257,0.58762,417,0.1916
+770,M,Domain D,-0.09447,1.69698,440,0.2065
+771,Q,Domain D,0.33967,0.59333,440,0.3021
+772,V,Domain D,0.53917,0.30849,440,0.1906
+773,A,Domain D,-0.95611,1.62087,417,1.2019
+774,D,Domain D,-0.2968,1.38701,440,0.3455
+775,L,Domain D,0.35595,0.65181,440,0.269
+776,Q,Domain D,0.12295,1.00082,440,0.6492
+777,S,Domain D,0.01006,1.3595,440,0.9802
+778,I,Domain D,0.36552,0.42454,440,0.2519
+779,N,Domain D,0.10757,1.09701,440,0.2971
+780,I,Domain D,-0.21876,1.20172,417,0.4672
+781,S,Domain D,0.4065,0.68457,417,0.2632
+782,G,Domain D,0.22073,0.49928,420,0.2993
+783,N,Domain D,0.06868,0.78943,440,0.2672
+784,G,Domain D,0.19031,0.28517,440,0.3978
+785,F,Domain D,-0.66948,1.36404,440,1.0906

@@ -15,11 +15,13 @@ FOLDED = ("ZN_FING", "DOMAIN", "DNA_BIND")
 POINT = ("MOD_RES", "MOTIF", "SITE", "CROSSLNK", "ZN_FING", "BINDING", "ACT_SITE")
 
 
-def entry_text(acc: str, cache_dir: Path, fetch) -> str:
+def entry_text(acc: str, cache_dir: Path, fetch_txt) -> str:
+    """Cached UniProt flat file. `fetch_txt` takes an accession and returns the
+    entry; src/fetchers.py supplies one."""
     cache_dir.mkdir(parents=True, exist_ok=True)
     p = cache_dir / f"{acc}.txt"
     if not p.exists():
-        p.write_text(fetch(f"{BASE}/{acc}.txt", "uniprot", accept="text/plain"))
+        p.write_text(fetch_txt(acc))
     return p.read_text()
 
 

@@ -2,8 +2,19 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
+# data/ holds regenerable intermediates -- except the four files that come
+# from the network. Ensembl's REST archives keep only ~5 releases and have gone
+# down before, so an archive URL cannot be relied on to pin the ortholog set.
+# Committing the fetched inputs is what actually makes s02 onward reproducible,
+# and it lets CI run with no network at all.
 data/*
 !data/.gitkeep
+!data/README.md
+!data/orthologs.json
+!data/orthologs.fa
+!data/P08047.txt
+!data/species.tre
+!data/lineages.json
 results/*
 !results/.gitkeep
 *.log
@@ -14,3 +25,12 @@ results/*
 *.model.gz
 *.splits.nex
 *.contree
+
+# Stage 7's model: 5.4 GB. Committing it would be rejected by GitHub's 100 MB
+# file limit after the push has already uploaded most of it. See docs/PEINT.md.
+model_checkpoints/
+*.ckpt
+*.zst
+
+# Structure files cached by s09 from RCSB; re-fetched on demand.
+data/pdb/

@@ -1,12 +1,23 @@
-# External binaries the pipeline shells out to.
-#   conda env create -f environment.yml && conda activate sp1-idr-phylo
+# conda env create -f environment.yml && conda activate sp1-idr-phylo
+#
+# IQ-TREE: the published numbers came from 3.1.4, but bioconda does not carry
+# 3.1.4 (it tops out around 3.1.2; 3.1.4 is in Debian as iqtree3). So this
+# constrains the MAJOR version, which is the part that matters -- IQ-TREE 2
+# gives different branch lengths and therefore different site rates -- and
+# leaves `make verify` to tell you whether your build reproduces the reference
+# within tolerance. The previous spec said `iqtree>=2.2`, which silently
+# allowed a 2.x build.
+#
+# mafft and trimal are bounded rather than pinned: the versions used for the
+# published run were not recorded, and inventing one would be worse than saying
+# so. Every run writes the exact versions it used to results/provenance.json.
 name: sp1-idr-phylo
 channels: [conda-forge, bioconda]
 dependencies:
-  - python>=3.10
-  - mafft
-  - iqtree>=2.2
-  - trimal
+  - python=3.11
+  - iqtree>=3.1,<4
+  - mafft>=7.520,<8
+  - trimal>=1.4,<2
   - pip
   - pip:
       - -r requirements.txt

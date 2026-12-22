@@ -113,9 +113,11 @@ def main() -> None:
             r = minimize_scalar(lambda la: -gls_logL(ou(np.exp(la)), x),
                                 bounds=(np.log(1e-3), np.log(1e4)), method="bounded")
             a = float(np.exp(r.x)); lo = gls_logL(ou(a), x)
+            # see s08: a bound hit is a degenerate search, not a fitted alpha
+            bound = "upper" if a > 9e3 else "lower" if a < 1.1e-3 else ""
             A = {"BM": 4 - 2 * lb + 12 / (n - 3), "OU": 6 - 2 * lo + 24 / (n - 4),
                  "white": 4 - 2 * lw + 12 / (n - 3)}
-            best = min(A, key=A.get)
+            best = min(A, key=A.get) if not bound else f"degenerate ({bound} bound)"
             w.writerow([tr, round(lb, 3), round(lo, 3), round(lw, 3),
                         round(A["OU"] - A["BM"], 3), round(a, 4),
                         round(float(np.log(2) / a), 5), best])

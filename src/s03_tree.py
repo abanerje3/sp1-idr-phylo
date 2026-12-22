@@ -32,7 +32,8 @@ def main() -> None:
 
     run(["iqtree", "-s", str(DATA / "trimmed.fa"), "-te", str(sp),
          "-m", cfg["models"]["tree"], "--prefix", str(DATA / "tree"),
-         "--quiet", "-redo", "-T", "2"])
+         "--quiet", "-redo", "-T", "2",
+         "-seed", str(cfg.get("iqtree_seed", 12345))])
     shutil.copy(DATA / "tree.treefile", RESULTS / "scaffold_tree.nwk")
     print("wrote results/scaffold_tree.nwk")
 
