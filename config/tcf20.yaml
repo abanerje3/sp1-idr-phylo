@@ -1,0 +1,73 @@
+# TCF20 -- transcription factor 20
+# Generated from config/sp1.yaml. See README for what each field does.
+name: tcf20
+reference:
+  uniprot: Q9UGU0          # 1960 aa
+  ensembl_gene: ENSG00000100207
+  species: homo_sapiens
+
+# Start empty. s01 flags any ortholog whose N-terminus disagrees with the
+# reference, and you add the corrections it names. See README.
+isoform_overrides: {}
+
+taxa:
+  - pan_troglodytes
+  - pongo_abelii
+  - macaca_mulatta
+  - callithrix_jacchus
+  - microcebus_murinus
+  - mus_musculus
+  - rattus_norvegicus
+  - canis_lupus_familiaris
+  - bos_taurus
+  - loxodonta_africana
+  - dasypus_novemcinctus
+  - sarcophilus_harrisii
+  - notamacropus_eugenii
+  - gallus_gallus
+  - anolis_carolinensis
+  - chrysemys_picta_bellii
+  - crocodylus_porosus
+  - xenopus_tropicalis
+  - danio_rerio
+  - gadus_morhua
+  - latimeria_chalumnae
+  - callorhinchus_milii
+
+exclude: {}
+flag: {}
+
+qc:
+  min_length: 1000
+  min_occupancy: 0.8
+  trim_gap_threshold: 0.8
+  min_nterm_identity: 0.5
+  max_length_gain: 40
+
+outgroup: callorhinchus_milii
+
+models:
+  tree:  Q.MAMMAL+F+G4
+  rates: Q.MAMMAL+F+R4
+
+traits: [pct_Q, pct_ST, pct_G, pct_P, pct_arom, fcr, ncpr]
+
+iqtree_seed: 12345
+
+peint:
+  checkpoint: model_checkpoints/peint.ckpt
+  t_min: 0.05
+  t_max: 2.5
+
+# OVERRIDE, and a judgement call worth knowing about. The automatic rule gives
+# [1537, 1933], because it counts the A.T hook at 1537-1551 as folded. An
+# A.T hook is a short linear motif that sits inside disorder, not a domain, so
+# this pins the core to the PHD cluster instead (1829-1865 pre-PHD, 1885-1933
+# PHD) and leaves the hook inside the IDR, where s04 still reports it as its
+# own region. IDR becomes 1-1828 rather than 1-1536.
+# For the automatic behaviour instead, delete this line.
+folded_span: [1829, 1933]
+
+# s09 does not apply here: it needs C2H2 fingers matching
+# C-x(2,4)-C-x(10,14)-H-x(3,5)-H, and TCF20's are PHD-type (C4HC3).
+# `make zf` will exit cleanly saying no region matches.

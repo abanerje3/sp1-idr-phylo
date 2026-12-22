@@ -1,0 +1,76 @@
+# PHF14 -- PHD finger protein 14
+# Generated from config/sp1.yaml. See README for what each field does.
+name: phf14
+reference:
+  uniprot: O94880          # 948 aa
+  ensembl_gene: ENSG00000106443
+  species: homo_sapiens
+
+# Start empty. s01 flags any ortholog whose N-terminus disagrees with the
+# reference, and you add the corrections it names. See README.
+isoform_overrides: {}
+
+taxa:
+  - pan_troglodytes
+  - pongo_abelii
+  - macaca_mulatta
+  - callithrix_jacchus
+  - microcebus_murinus
+  - mus_musculus
+  - rattus_norvegicus
+  - canis_lupus_familiaris
+  - bos_taurus
+  - loxodonta_africana
+  - dasypus_novemcinctus
+  - sarcophilus_harrisii
+  - notamacropus_eugenii
+  - gallus_gallus
+  - anolis_carolinensis
+  - chrysemys_picta_bellii
+  - crocodylus_porosus
+  - xenopus_tropicalis
+  - lepisosteus_oculatus
+  - danio_rerio
+  - gadus_morhua
+  - latimeria_chalumnae
+  - callorhinchus_milii
+
+exclude: {}
+flag: {}
+
+qc:
+  min_length: 500
+  min_occupancy: 0.8
+  trim_gap_threshold: 0.8
+  min_nterm_identity: 0.5
+  max_length_gain: 20
+
+outgroup: callorhinchus_milii
+
+models:
+  tree:  Q.MAMMAL+F+G4
+  rates: Q.MAMMAL+F+R4
+
+traits: [pct_Q, pct_ST, pct_G, pct_P, pct_arom, fcr, ncpr]
+
+iqtree_seed: 12345
+
+peint:
+  checkpoint: model_checkpoints/peint.ckpt
+  t_min: 0.05
+  t_max: 2.5
+
+# REQUIRED OVERRIDE. O94880's five PHD/C2HC fingers are scattered:
+#   319-380 PHD-1, 382-415 C2HC pre-PHD, 439-499 PHD-2, 725-779 PHD-3,
+#   868-921 PHD-4
+# The automatic rule (min start .. max end) would give [319, 921] = 64% of the
+# protein, wrongly calling the long linkers at 500-724 and 780-867 folded.
+# This pins the folded core to the N-terminal PHD cluster, so the IDR is the
+# 318-residue N-terminal region. PHF14 has several IDRs and this pipeline
+# models one; to study a different linker, move this span and re-run into a
+# separate results directory.
+folded_span: [319, 499]
+
+# s09 does not apply here: it needs C2H2 fingers matching
+# C-x(2,4)-C-x(10,14)-H-x(3,5)-H, and PHF14's are PHD-type (C4HC3).
+# `make zf` will exit cleanly saying no region matches.
