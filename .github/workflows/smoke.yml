@@ -1,0 +1,52 @@
+name: pipeline
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  offline-run:
+    # Stages 2-6 run entirely from the inputs committed in data/, so this
+    # needs no network and catches a dependency change before a collaborator
+    # does. Stage 1 is excluded: it talks to Ensembl, whose ortholog sets
+    # change between releases, so it is not a stable CI target.
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash -el {0}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-file: environment.yml
+          cache-environment: true
+
+      - name: Versions actually installed
+        run: |
+          iqtree --version | head -1
+          mafft --version 2>&1 | head -1
+          trimal --version 2>&1 | head -2
+          python -c "import sys; print(sys.version)"
+
+      - name: Every source file parses
+        run: python -m compileall -q src scripts
+
+      - name: Run stages 2-6
+        run: make offline
+
+      - name: Record provenance
+        run: make provenance
+
+      - name: Reproduce the reference outputs
+        run: make verify
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results
+          path: |
+            results/
+            data/*.iqtree
