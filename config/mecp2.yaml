@@ -1,0 +1,74 @@
+# MeCP2 -- methyl-CpG binding protein 2
+# Generated from config/sp1.yaml. See README.
+name: mecp2
+reference:
+  uniprot: P51608          # 486 aa
+  ensembl_gene: ENSG00000169057
+  species: homo_sapiens
+
+isoform_overrides: {}
+
+taxa:
+  - pan_troglodytes
+  - pongo_abelii
+  - macaca_mulatta
+  - callithrix_jacchus
+  - microcebus_murinus
+  - mus_musculus
+  - rattus_norvegicus
+  - canis_lupus_familiaris
+  - bos_taurus
+  - loxodonta_africana
+  - dasypus_novemcinctus
+  - sarcophilus_harrisii
+  - notamacropus_eugenii
+  - gallus_gallus
+  - anolis_carolinensis
+  - chrysemys_picta_bellii
+  - crocodylus_porosus
+  - xenopus_tropicalis
+  - lepisosteus_oculatus
+  - danio_rerio
+  - gadus_morhua
+  - latimeria_chalumnae
+  - callorhinchus_milii
+
+exclude: {}
+flag: {}
+
+qc:
+  min_length: 250
+  min_occupancy: 0.8
+  trim_gap_threshold: 0.8
+  min_nterm_identity: 0.5
+  max_length_gain: 15
+
+outgroup: callorhinchus_milii
+
+models:
+  tree:  Q.MAMMAL+F+G4
+  rates: Q.MAMMAL+F+R4
+
+traits: [pct_Q, pct_ST, pct_G, pct_P, pct_arom, fcr, ncpr]
+
+iqtree_seed: 12345
+
+# The MBD is the only real folded unit. IDRs become N-term 1-89 and
+# C-term 163-486 -- the TRD and C-terminal tail, which the old single-span
+# model could not reach because they sit AFTER the domain.
+folded_spans: [[90, 162]]
+
+# Superseded, kept for reference:
+# OVERRIDE. The automatic rule gives [90, 277], because it counts the two
+# A.T hooks (185-197, 265-277) as folded, which drags the "core" across the
+# 147-275 Disordered region. The MBD at 90-162 is the only real domain, so
+# the core is pinned to it and the hooks stay in the IDR.
+#
+# KNOWN LIMITATION for this protein: the pipeline defines the IDR as whatever
+# precedes the folded core, so here that is only residues 1-89. MeCP2's large
+# disordered regions (the TRD and the C-terminal tail, 163-486) sit AFTER the
+# MBD and so are not covered by s05's composition traits. s04 per-site rates
+# and the s06 figures do cover the whole protein.
+# folded_span: [90, 162]
+
+# s09 does not apply: MeCP2 has no C2H2 zinc fingers.

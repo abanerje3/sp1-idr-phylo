@@ -35,7 +35,11 @@ taxa:
   - latimeria_chalumnae
   - callorhinchus_milii
 
-exclude: {}
+exclude:
+  # Only 33 aa N-terminal to the folded core, against 318 in human:
+  # a truncated 5' annotation, not a short IDR. s05 cannot compute
+  # composition traits for it and exits rather than guess.
+  chrysemys_picta_bellii: "33 aa N-terminal to the folded core; truncated annotation"
 flag: {}
 
 qc:
@@ -60,16 +64,23 @@ peint:
   t_min: 0.05
   t_max: 2.5
 
-# REQUIRED OVERRIDE. O94880's five PHD/C2HC fingers are scattered:
+# All five PHD/C2HC fingers, each its own folded unit. PHD-1 and the pre-PHD
+# finger are 1 residue apart and merge; the rest leave real disordered linkers
+# between them, which the pipeline now fits separately:
+#   IDR N-term 1-318, IDR inter 500-724, IDR inter 780-867.
+# (416-438 and 922-948 fall under qc.min_idr_len and appear in s04 and the
+# figures but get no model fit.)
+folded_spans: [[319, 380], [382, 415], [439, 499], [725, 779], [868, 921]]
+
+# Superseded, kept for reference. This collapsed the five fingers and the
+# linkers between them into one block, so only the N-terminal IDR was studied:
 #   319-380 PHD-1, 382-415 C2HC pre-PHD, 439-499 PHD-2, 725-779 PHD-3,
 #   868-921 PHD-4
 # The automatic rule (min start .. max end) would give [319, 921] = 64% of the
 # protein, wrongly calling the long linkers at 500-724 and 780-867 folded.
-# This pins the folded core to the N-terminal PHD cluster, so the IDR is the
-# 318-residue N-terminal region. PHF14 has several IDRs and this pipeline
-# models one; to study a different linker, move this span and re-run into a
-# separate results directory.
-folded_span: [319, 499]
+# This pinned the folded core to the N-terminal PHD cluster, so only the
+# 318-residue N-terminal region counted as the IDR.
+# folded_span: [319, 499]
 
 # s09 does not apply here: it needs C2H2 fingers matching
 # C-x(2,4)-C-x(10,14)-H-x(3,5)-H, and PHF14's are PHD-type (C4HC3).

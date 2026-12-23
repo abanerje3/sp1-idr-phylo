@@ -113,12 +113,14 @@ def main() -> None:
         print("  WARNING no ortholog returned for:", ", ".join(sorted(missing)))
 
     # folded core, from the reference entry
-    span = cfg.get("folded_span")
+    spans = [tuple(x) for x in cfg["folded_spans"]] if cfg.get("folded_spans") else None
+    span = cfg.get("folded_span") or (spans and (spans[0][0], spans[-1][1]))
     if span:
         span = tuple(span)
         print(f"  folded core from config: {span[0]}-{span[1]}")
     else:
         txt = uniprot.entry_text(ref["uniprot"], DATA, fetch.uniprot_txt)
+        spans = spans or uniprot.folded_spans(uniprot.features(txt))
         span = uniprot.folded_span(uniprot.features(txt))
         print(f"  folded core from UniProt {ref['uniprot']}: {span[0]}-{span[1]}")
 
@@ -153,7 +155,9 @@ def main() -> None:
 
     write_fasta(DATA / "orthologs.fa", {k: v["seq"] for k, v in kept.items()})
     (DATA / "orthologs.json").write_text(json.dumps(
-        {"folded_span": list(span), "reference": ref["species"], "records": kept}, indent=1))
+        {"folded_span": list(span),
+         "folded_spans": [list(x) for x in (spans or [span])],
+         "reference": ref["species"], "records": kept}, indent=1))
     print(f"kept {len(kept)} sequences -> data/orthologs.fa")
 
 

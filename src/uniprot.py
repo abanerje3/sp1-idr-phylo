@@ -51,19 +51,68 @@ def sequence_length(txt: str) -> int:
                        txt.split("\nSQ ")[1].split("\n")[1:] if not ln.startswith("//")))
 
 
-def folded_span(feats: list[dict]) -> tuple[int, int]:
-    """First..last residue of the folded core (zinc fingers, domains, DNA-binding).
+def folded_spans(feats: list[dict], merge_gap: int = 10) -> list[tuple[int, int]]:
+    """Each folded unit as its own span, in order, overlapping ones merged.
 
-    This is what separates the disordered region from the structured one, so it
-    sets the IDR boundary for every composition trait downstream.
+    A protein is not one folded block with disorder in front of it. PHF14 has
+    five PHD/C2HC fingers spread over two thirds of its length, with long
+    disordered linkers between them; MeCP2's only domain sits a fifth of the
+    way in, with most of its disorder downstream. Returning min..end across all
+    features, as this function used to, calls those linkers folded.
+
+    Units closer than merge_gap are merged: the 1-residue step between PHF14's
+    PHD-1 and its pre-PHD finger is not an IDR.
     """
-    hits = [f for f in feats if f["key"] in FOLDED]
+    hits = sorted(((f["start"], f["end"]) for f in feats if f["key"] in FOLDED))
     if not hits:
         raise SystemExit(
             "No ZN_FING, DOMAIN or DNA_BIND feature in the reference UniProt entry, "
-            "so the folded core cannot be located. Set `folded_span: [start, end]` "
+            "so the folded core cannot be located. Set `folded_spans: [[a, b], ...]` "
             "in the config for this protein.")
-    return min(f["start"] for f in hits), max(f["end"] for f in hits)
+    out = [list(hits[0])]
+    for a, b in hits[1:]:
+        if a - out[-1][1] <= merge_gap:
+            out[-1][1] = max(out[-1][1], b)
+        else:
+            out.append([a, b])
+    return [tuple(x) for x in out]
+
+
+def folded_span(feats: list[dict]) -> tuple[int, int]:
+    """First..last residue across every folded unit.
+
+    Kept so that a config written against the old single-span model still
+    resolves. Prefer folded_spans: this collapses several domains and the
+    disorder between them into one block.
+    """
+    sp = folded_spans(feats)
+    return sp[0][0], sp[-1][1]
+
+
+def idr_spans(length: int, folded: list[tuple[int, int]],
+              min_len: int = 30) -> list[tuple[int, int, str]]:
+    """The disordered regions: whatever the folded units leave, named by where
+    they sit. Spans shorter than min_len are dropped -- a composition
+    percentage over 20 residues is mostly noise.
+
+    Returns [(start, end, name)] with names like "N-term 1-318",
+    "inter 500-724", "C-term 922-948".
+    """
+    folded = sorted(folded)
+    gaps, prev = [], 0
+    for a, b in folded:
+        if a - prev > 1:
+            gaps.append((prev + 1, a - 1))
+        prev = max(prev, b)
+    if prev < length:
+        gaps.append((prev + 1, length))
+    out = []
+    for a, b in gaps:
+        if b - a + 1 < min_len:
+            continue
+        where = "N-term" if a == 1 else ("C-term" if b == length else "inter")
+        out.append((a, b, f"{where} {a}-{b}"))
+    return out
 
 
 def region_partition(feats: list[dict], length: int, min_block: int = 4) -> list[list]:

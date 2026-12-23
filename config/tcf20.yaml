@@ -44,7 +44,10 @@ qc:
   min_nterm_identity: 0.5
   max_length_gain: 40
 
-outgroup: callorhinchus_milii
+# callorhinchus_milii is only a 287 aa fragment for TCF20 and is
+# dropped by min_length, so it cannot root the tree. danio_rerio is
+# the deepest branch of what survives.
+outgroup: danio_rerio
 
 models:
   tree:  Q.MAMMAL+F+G4
@@ -59,6 +62,10 @@ peint:
   t_min: 0.05
   t_max: 2.5
 
+# The pre-PHD and PHD fingers as two units; the A.T hook stays in the IDR.
+folded_spans: [[1829, 1865], [1885, 1933]]
+
+# Superseded, kept for reference:
 # OVERRIDE, and a judgement call worth knowing about. The automatic rule gives
 # [1537, 1933], because it counts the A.T hook at 1537-1551 as folded. An
 # A.T hook is a short linear motif that sits inside disorder, not a domain, so
@@ -66,7 +73,7 @@ peint:
 # PHD) and leaves the hook inside the IDR, where s04 still reports it as its
 # own region. IDR becomes 1-1828 rather than 1-1536.
 # For the automatic behaviour instead, delete this line.
-folded_span: [1829, 1933]
+# folded_span: [1829, 1933]
 
 # s09 does not apply here: it needs C2H2 fingers matching
 # C-x(2,4)-C-x(10,14)-H-x(3,5)-H, and TCF20's are PHD-type (C4HC3).

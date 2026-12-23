@@ -61,7 +61,7 @@ Everything else is derived, with an override if you disagree:
 
 | what | derived from | override |
 |---|---|---|
-| folded core (sets the IDR boundary) | the reference's UniProt `ZN_FING` / `DOMAIN` / `DNA_BIND` | `folded_span:` |
+| folded units (set the IDR boundaries) | the reference's UniProt `ZN_FING` / `DOMAIN` / `DNA_BIND`, merged when under 10 aa apart | `folded_spans:` |
 | region partition | the reference's UniProt feature table | `regions:` |
 | species topology | NCBI Taxonomy | `species_tree:` |
 

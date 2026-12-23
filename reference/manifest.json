@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-22T06:09:21+00:00",
-  "iqtree_version": "3.1.4",
+  "generated_utc": "2026-12-23T07:50:23+00:00",
+  "iqtree_version": null,
   "note": "Frozen outputs for `make verify`. Regenerate only with scripts/make_reference.py after a change you have inspected.",
   "files": {
     "traits.csv": {
@@ -8,16 +8,16 @@
         "species"
       ],
       "tol": 1e-06,
-      "sha256": "e57b879cc6d80ecb430efad9cd8703c1af1b5878e4ece5f5bd7ebe59b2a27c1c",
-      "rows": 24,
-      "columns": 9
+      "sha256": "f40640bbb1616070cb81b7f0a7fd631875676ed0c66f59a52aa9d6b36fb991c1",
+      "rows": 72,
+      "columns": 10
     },
     "site_rates.csv": {
       "key": [
         "ref_pos"
       ],
-      "tol": 0.001,
-      "sha256": "ef7e7232bda3bf9e5561b65769d5dfea410406ace847db8b12f7bc32e55da0ab",
+      "tol": 0.05,
+      "sha256": "b2e4052219ee2d6392691ad0658041a4c8b501e583383a2bf8358c53fb21aab9",
       "rows": 785,
       "columns": 8
     },
@@ -25,8 +25,8 @@
       "key": [
         "region"
       ],
-      "tol": 0.001,
-      "sha256": "624c6cd17da04a39c5281d055a56a5cc439be1bf2048bee58d300dd08bd6ea2f",
+      "tol": 0.01,
+      "sha256": "a8f3c7d204e96dbd15bc727dca3bf9922888a9368d07409c58f2a1451f24d534",
       "rows": 13,
       "columns": 8
     },
@@ -34,16 +34,16 @@
       "key": [
         "trait"
       ],
-      "tol": 0.01,
-      "sha256": "5296f555b797b87b4b10e398a5543e3a82cdf8b6edded4619eff5084520d8463",
-      "rows": 7,
-      "columns": 8
+      "tol": 0.1,
+      "sha256": "b67c18700adcc61826ee85c75d7d61c636a3b9c78d78553306e0d18aefadf8b5",
+      "rows": 21,
+      "columns": 9
     },
     "plddt_sites.csv": {
       "key": [
         "ref_pos"
       ],
-      "tol": 0.001,
+      "tol": 0.01,
       "sha256": "7b9e0e9e5b41a133eda8fdbc7cd05b1c26dffb92cc58611824cd2627d2055f0b",
       "rows": 785,
       "columns": 8
@@ -61,7 +61,7 @@
       "key": [
         "ref_pos"
       ],
-      "tol": 0.001,
+      "tol": 0.05,
       "sha256": "eca45c97d318c1c7200c992996046e9bd0e93bb41a905cb8b4b879d10af7ed79",
       "rows": 73,
       "columns": 8

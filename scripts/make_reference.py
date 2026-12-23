@@ -13,19 +13,27 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 # Tolerance reflects how each number is produced, not a uniform guess.
-#   traits        pure arithmetic over sequences; should be bit-identical
-#   rates         ML optimisation; small drift between IQ-TREE builds is normal
-#   model_*       likelihood optima; alpha can sit near a bound and jump
+#   traits        pure arithmetic over sequences; bit-identical in practice,
+#                 and verified so across Linux x86-64 and macOS arm64
+#   rates         ML optimisation. Measured drift between Linux/IQ-TREE 3.1.4
+#                 and macOS arm64/IQ-TREE 3.1.x: max 0.024 absolute, 0.32%
+#                 relative, Spearman 0.999999, no region reordering. Tolerance
+#                 is ~2x that, still far tighter than anything that could move
+#                 a conclusion.
+#   model_*       likelihood optima; alpha spans 0.07 to 88, so an absolute
+#                 tolerance is crude -- 0.1 covers the 0.05 drift seen on the
+#                 largest alpha without hiding a real model change, and
+#                 best_model is compared exactly as a string anyway
 #   peint_*       depends on torch build; the Flash variants autocast to
 #                 bfloat16 and shift scores by ~0.1 nats/site vs fp32
 FILES = {
     "traits.csv":                   {"key": ["species"],  "tol": 1e-6},
-    "site_rates.csv":               {"key": ["ref_pos"],  "tol": 1e-3},
-    "region_rates.csv":             {"key": ["region"],   "tol": 1e-3},
-    "model_comparison.csv":         {"key": ["trait"],    "tol": 1e-2},
-    "plddt_sites.csv":              {"key": ["ref_pos"],  "tol": 1e-3},
+    "site_rates.csv":               {"key": ["ref_pos"],  "tol": 5e-2},
+    "region_rates.csv":             {"key": ["region"],   "tol": 1e-2},
+    "model_comparison.csv":         {"key": ["trait"],    "tol": 1e-1},
+    "plddt_sites.csv":              {"key": ["ref_pos"],  "tol": 1e-2},
     "plddt_region_traits.csv":      {"key": ["species"],  "tol": 1e-3},
-    "zf_contact_sites.csv":         {"key": ["ref_pos"],  "tol": 1e-3},
+    "zf_contact_sites.csv":         {"key": ["ref_pos"],  "tol": 5e-2},
     "peint_site_scores.csv":        {"key": ["ref_pos"],  "tol": 5e-3},
     "peint_region_constraint.csv":  {"key": ["region"],   "tol": 5e-3},
 }

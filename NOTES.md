@@ -325,3 +325,49 @@ s01-s08 are protein-agnostic. s09 is not: it works only where the reference
 protein has C2H2 fingers matching the regex. A different DNA-binding fold needs
 its own co-crystal and its own anchor. `data/pdb/1aay.cif` is a cache; s09
 re-fetches it from RCSB on first run.
+
+
+## Every IDR, not just the first (2026-12-23)
+
+Until now the pipeline took one folded span and called everything before it
+"the IDR". For a protein with one domain near the C-terminus that is right; for
+anything else it silently studied a fraction of the disorder. MeCP2 was the
+clearest loss: its folded core is the MBD at 90-162, so s05 fitted the 89
+residues N-terminal to it and ignored the TRD and the C-terminal tail, 324
+residues that are most of what the protein is.
+
+`uniprot.folded_spans` now returns every folded feature as its own unit (merging
+units under 10 aa apart, which is why PHF14's PHD-1 and its pre-PHD finger stay
+one block), and `uniprot.idr_spans` takes the complement: every stretch between
+and around them of at least `qc.min_idr_len` residues, default 30. s05 fits each
+IDR separately and adds a pooled row; `traits.csv` and `model_comparison.csv`
+gained a leading `idr` column.
+
+What it changed:
+
+| protein | IDRs before | IDRs now |
+|---|---|---|
+| SP1   | 1-625 | 1-625, **709-785** |
+| PHF14 | 1-318 | 1-318, **500-724**, **780-867** |
+| MECP2 | 1-89  | 1-89, **163-486** |
+| TCF20 | 1-1828 | 1-1828 (unchanged; its only IDR over 30 aa) |
+
+Sp1's 1-625 numbers are bit-identical to the frozen reference, so the change is
+purely additive and the earlier conclusions stand. The reference was regenerated
+to carry the new rows.
+
+Two findings the old model could not reach. PHF14's slowest 25-aa IDR window is
+570-594 (rate 0.117), inside the inter-PHD linker at 500-724, which beats
+anything in the N-terminal region the pipeline used to be limited to. And every
+trait of that linker comes back `degenerate (lower bound)`: its composition
+barely varies across 23 taxa, so the OU likelihood surface is flat in alpha.
+That is a real result, not a fitting failure, but it means the linker's
+constraint should be read off the rates, not off an OU half-life.
+
+One caution. MeCP2's new C-term IDR rests on the same alignment whose 12/22
+taxa are flagged for the e1/e2 isoform split, so treat its fits as the least
+trustworthy of the four until `isoform_overrides` is filled in.
+
+s05 no longer exits when one taxon is too short to cover an IDR. It warns and
+drops that IDR when more than 25% of taxa cover under 30% of the reference
+span. The old hard exit is what stopped the first PHF14 run at s04.
